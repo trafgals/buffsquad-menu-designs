@@ -1,0 +1,165 @@
+{
+ "about": "The prompt of every picture in Flyer. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "flyer_main": {
+   "size": [2048, 1152],
+   "seed": 1,
+   "steps": 20,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card, like a sci-fi paperback cover. Four colossal heroes, as big as mountains, rise shoulder to shoulder from behind the curved edge of a dark planet, seen from the chest up, looking down at us, one fist each raised to the sky. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades and a teal satin bomber jacket; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap and a bright yellow sleeveless zip top. Their clothes have polished chrome plates and glowing jewels painted on. Directly behind their heads a blinding white and gold star bursts, and fans of violet, cyan and hot orange laser beams shoot outwards across a deep indigo sky full of stars, two ringed planets and swirling magenta nebula. The dark planet fills the bottom third of the picture, almost black, scattered with thousands of tiny city lights. The top fifth is only deep indigo starry sky and beams. No writing, no letters, no logos."
+  },
+  "flyer_up": {
+   "size": [896, 1600],
+   "seed": 2,
+   "steps": 20,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card, like a sci-fi paperback cover. Four colossal heroes, as big as mountains, tower over us in a tight group, two behind and two in front, all four faces clearly visible, looking down at us, seen from the waist up in the upper half of the picture; the two behind each raise one fist to the sky. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades and a teal satin bomber jacket; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap and a bright yellow sleeveless zip top. Their clothes have polished chrome plates and glowing jewels painted on. Directly behind their heads a blinding white and gold star bursts, and fans of violet, cyan and hot orange laser beams shoot outwards across a deep indigo sky full of stars, ringed planets and swirling magenta nebula. The heroes rise from behind the curved edge of a dark planet which fills the whole lower half of the picture, almost black, scattered with thousands of tiny city lights. The top eighth is only deep indigo starry sky and beams. No writing, no letters, no logos."
+  },
+  "flyer_glitch-psydub": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar, and a dark knitted beanie. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge fists raised beside his head. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a glowing emerald and turquoise nebula with a big ringed green planet and beams of light. No writing, no letters."
+  },
+  "flyer_house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "house-neon-mesh"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: a muscular man with short brown hair and gold aviator sunglasses, in a hot pink mesh sleeveless zip vest over a white T-shirt. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, one arm straight up in the air with an open hand, the other on his hip. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a rose-pink and gold sunrise nebula with a huge pale pink planet and soft beams of light. No writing, no letters."
+  },
+  "flyer_krushfunk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "kf-crush-boss"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: a huge fat strongman with a red leather cap, a thick gold chain, a red mesh vest and a black and red quilted sleeveless jacket with pink studs. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, smashing one fist into his open palm in front of his chest. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a blazing crimson nebula with a dark red planet cracking open and fiery sparks. No writing, no letters."
+  },
+  "flyer_world-montagem": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "wm-saz-runner"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: a lean muscular man with a patterned headscarf tied behind his head, in an embroidered orange suede waistcoat over a cream vest. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms crossed over his chest. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a burning amber and orange nebula with a huge setting sun and golden beams. No writing, no letters."
+  },
+  "flyer_uk-garage": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "garage-cargo-camo"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: a muscular man with ginger hair and a cyan mirrored visor, a thick silver chain, and an open camouflage bomber jacket over a black vest. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, pointing straight at us with one hand, the other behind his ear. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a bright cyan and sky-blue nebula with an icy blue planet and beams of light. No writing, no letters."
+  },
+  "flyer_phonk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ph-cold-hashbrown"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: a man in a black bucket hat, a thick gold chain, and an open black hooded jacket over a purple T-shirt. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, holding the front of his jacket open with both hands. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a sour lime-yellow and black nebula with a dark planet lit from behind by acid-green light. No writing, no letters."
+  },
+  "flyer_synthwave": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 20,
+   "refs": [
+    "synthwave-outrun"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: a muscular man with black swept-back hair and mirrored sunglasses, in a magenta leather biker jacket with the sleeves pushed up, over a black T-shirt. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, one fist raised high, the other hand holding his lapel. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a hot pink and violet nebula with a giant magenta sun and beams of light. No writing, no letters."
+  },
+  "flyer_techno": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "techno-303"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: a big heavy man with brown hair and a glowing cyan visor, in a teal satin track jacket with pale turquoise sleeves. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms raised with open hands. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a cold steel-blue and silver nebula with a chrome space station and thin white beams of light. No writing, no letters."
+  },
+  "flyer_psytrance": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "psy-spiral"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: a muscular man with black hair, a purple headband, and a purple sleeveless top with a hypnotic spiral on it, with bright green bands round his arms. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms spread wide and up like a mystic, palms open. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a swirling violet and orange spiral galaxy with two small moons and rainbow beams. No writing, no letters."
+  },
+  "flyer_dubstep": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dub-welding"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: a hugely muscular man with black hair and brass welding goggles over his eyes, in an open olive-green sleeveless work jacket. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, both fists clenched in front of his chest, flexing. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a murky green storm nebula with a huge dark planet and green lightning. No writing, no letters."
+  },
+  "flyer_purplesound": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "purple-gfunk-glide"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: an athletic man with quiffed brown hair and white shutter shades, in a shiny purple satin bomber jacket over a white T-shirt. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, one hand up by his ear, the other pointing up at the sky. His clothes have polished chrome plates and glowing jewels painted on. Behind him, an ultraviolet and magenta nebula with a violet ringed planet and beams of light. No writing, no letters."
+  },
+  "flyer_uk-grime": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ug-estate-eski"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: a bearded man in a black bobble hat, and a navy blue padded sleeveless jacket over a long-sleeved black top. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms folded across his chest. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a freezing midnight-blue nebula with an ice moon and pale blue beams of light. No writing, no letters."
+  },
+  "flyer_tech-house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "th-mop-bucket"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: a muscular man in a brown flat cap and a burnt-orange vest, with a white towel over one shoulder. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, clapping his hands above his head. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a warm bronze and tangerine nebula with a brown gas-giant planet and golden beams. No writing, no letters."
+  },
+  "flyer_jungle": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: a lean muscular man in a black cap and a bright yellow sleeveless zip top. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, running on the spot with both fists up, straight at us. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a golden yellow nebula with a yellow sun behind a dark planet and bright beams. No writing, no letters."
+  },
+  "flyer_dnb-gabber": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dnb-riot"
+   ],
+   "prompt": "An early-1990s British rave flyer painting: airbrushed science-fantasy illustration with silky smooth airbrush gradients, hot glossy highlights, four-pointed star glints, fine paint speckle and over-saturated ink on glossy card. The person is exactly the person in the reference image: a huge fat scowling man in a black studded bucket hat, a purple tactical vest full of pockets and a bright pink T-shirt. He is a colossal cosmic hero seen from head to hips, straight on, exactly in the middle of the picture, facing us, leaning forward and roaring with both fists clenched. His clothes have polished chrome plates and glowing jewels painted on. Behind him, a violent scarlet and black nebula with an exploding planet and red lightning. No writing, no letters."
+  }
+ }
+}

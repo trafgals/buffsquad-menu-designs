@@ -1,0 +1,172 @@
+{
+ "about": "The prompt of every picture in Kandi. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "fur": {
+   "size": [1536, 1152],
+   "seed": 2,
+   "steps": 20,
+   "refs": [],
+   "prompt": "Hot pink fluffy faux fur fabric laid flat, photographed straight from above with a cheap camera flash, long soft shaggy synthetic fibres in swirls and tufts, bright neon magenta-pink, even from edge to edge. Nothing else in the picture."
+  },
+  "kandi_main": {
+   "size": [2048, 1152],
+   "seed": 1,
+   "steps": 20,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999, slightly overexposed skin, saturated colours, dark background, film grain, a little lens smear. Four sweaty happy friends squeeze together shoulder to shoulder, seen from the waist up, both arms in the air. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades and a teal satin bomber jacket; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap and a bright yellow sleeveless zip top. All four are dressed up as candy ravers: dozens of chunky brightly coloured plastic pony-bead bracelets stacked from wrist to elbow on both arms, bead necklaces, little star and heart stickers on their cheeks, white cotton gloves, and glow sticks in their hands. Behind them, out of focus in the dark, a crowd with glow sticks and green, pink and orange stage lights in the smoke. Real photograph of real people, natural skin. No writing, no letters."
+  },
+  "kandi_up": {
+   "size": [1024, 1024],
+   "seed": 2,
+   "steps": 20,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999, slightly overexposed skin, saturated colours, dark background, film grain, a little lens smear. Four sweaty happy friends squeeze together in a tight group, two behind and two in front, all four faces close to the camera and clearly visible, both arms in the air. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades and a teal satin bomber jacket; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap and a bright yellow sleeveless zip top. All four are dressed up as candy ravers: dozens of chunky brightly coloured plastic pony-bead bracelets stacked from wrist to elbow on both arms, bead necklaces, little star and heart stickers on their cheeks, white cotton gloves, and glow sticks in their hands. Behind them, out of focus in the dark, a crowd with glow sticks and green, pink and orange stage lights in the smoke. Real photograph of real people, natural skin. No writing, no letters."
+  },
+  "kandi_glitch-psydub": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar, and a dark knitted beanie. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge fists raised beside his head. Behind him, out of focus in the dark, smoke lit in green and turquoise, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "house-neon-mesh"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: a muscular man with short brown hair and gold aviator sunglasses, in a hot pink mesh sleeveless zip vest over a white T-shirt. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one arm straight up in the air with an open hand, the other on his hip. Behind him, out of focus in the dark, smoke lit in pink and warm gold, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_krushfunk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "kf-crush-boss"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: a huge fat strongman with a red leather cap, a thick gold chain, a red mesh vest and a black and red quilted sleeveless jacket with pink studs. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, smashing one fist into his open palm in front of his chest. Behind him, out of focus in the dark, smoke lit in deep red and crimson, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_world-montagem": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "wm-saz-runner"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: a lean muscular man with a patterned headscarf tied behind his head, in an embroidered orange suede waistcoat over a cream vest. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms crossed over his chest. Behind him, out of focus in the dark, smoke lit in amber and orange, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_uk-garage": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "garage-cargo-camo"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: a muscular man with ginger hair and a cyan mirrored visor, a thick silver chain, and an open camouflage bomber jacket over a black vest. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, pointing straight at us with one hand, the other behind his ear. Behind him, out of focus in the dark, smoke lit in cyan and white, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_phonk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ph-cold-hashbrown"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: a man in a black bucket hat, a thick gold chain, and an open black hooded jacket over a purple T-shirt. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, holding the front of his jacket open with both hands. Behind him, out of focus in the dark, smoke lit in acid yellow-green, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_synthwave": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 20,
+   "refs": [
+    "synthwave-outrun"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: a muscular man with black swept-back hair and mirrored sunglasses, in a magenta leather biker jacket with the sleeves pushed up, over a black T-shirt. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one fist raised high, the other hand holding his lapel. Behind him, out of focus in the dark, smoke lit in hot pink and violet, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_techno": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "techno-303"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: a big heavy man with brown hair and a glowing cyan visor, in a teal satin track jacket with pale turquoise sleeves. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms raised with open hands. Behind him, out of focus in the dark, smoke lit in white and cold blue, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_psytrance": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "psy-spiral"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: a muscular man with black hair, a purple headband, and a purple sleeveless top with a hypnotic spiral on it, with bright green bands round his arms. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms spread wide and up like a mystic, palms open. Behind him, out of focus in the dark, smoke lit in violet and orange, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_dubstep": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dub-welding"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: a hugely muscular man with black hair and brass welding goggles over his eyes, in an open olive-green sleeveless work jacket. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both fists clenched in front of his chest, flexing. Behind him, out of focus in the dark, smoke lit in deep green, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_purplesound": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "purple-gfunk-glide"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: an athletic man with quiffed brown hair and white shutter shades, in a shiny purple satin bomber jacket over a white T-shirt. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one hand up by his ear, the other pointing up at the sky. Behind him, out of focus in the dark, smoke lit in ultraviolet and magenta, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_uk-grime": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ug-estate-eski"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: a bearded man in a black bobble hat, and a navy blue padded sleeveless jacket over a long-sleeved black top. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms folded across his chest. Behind him, out of focus in the dark, smoke lit in cold ice blue, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_tech-house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "th-mop-bucket"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: a muscular man in a brown flat cap and a burnt-orange vest, with a white towel over one shoulder. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, clapping his hands above his head. Behind him, out of focus in the dark, smoke lit in tangerine and brown, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_jungle": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: a lean muscular man in a black cap and a bright yellow sleeveless zip top. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, running on the spot with both fists up, straight at us. Behind him, out of focus in the dark, smoke lit in golden yellow and green, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  },
+  "kandi_dnb-gabber": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dnb-riot"
+   ],
+   "prompt": "A snapshot taken with a cheap disposable camera and its harsh built-in flash at a happy hardcore rave in 1999: slightly overexposed skin, saturated colours, film grain. The person is exactly the person in the reference image: a huge fat scowling man in a black studded bucket hat, a purple tactical vest full of pockets and a bright pink T-shirt. He is a real person, dressed up as a candy raver: dozens of chunky brightly coloured plastic pony-bead bracelets stacked up both forearms, bead necklaces, and a few little star stickers on his cheeks. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, leaning forward and roaring with both fists clenched. Behind him, out of focus in the dark, smoke lit in scarlet red, and tiny glow sticks. Real photograph, natural skin. No writing, no letters."
+  }
+ }
+}

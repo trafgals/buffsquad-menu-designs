@@ -1,0 +1,11 @@
+.laser { background: #000; }
+.laser .shot { filter: grayscale(1) contrast(1.06); }
+.laser .tint { mix-blend-mode: multiply; }
+.laser .soft { color: #fff; text-shadow: 0 0 .5em #000, 0 0 1em #000, 0 0 2px #000; }
+.laser .label { display: inline-block; font: 400 .98em/1 Anton, Impact, sans-serif; letter-spacing: .06em; padding: .18em .55em .2em; color: #000; background: var(--c); text-shadow: none; white-space: nowrap; }
+.laser kbd { background: none; border: 1.5px solid #fff; color: #fff; }
+.laser .spine, .laser .open, .laser .card { overflow: hidden; background: #000; }
+.laser .open { overflow: visible; }
+.laser .dots { display: flex; align-items: center; justify-content: center; }
+.laser .btn { border: 2px solid var(--c); color: #fff; background: rgba(0,0,0,.8); }
+.laser .btn.go { background: var(--c); color: #000; box-shadow: 0 0 18px var(--c); }

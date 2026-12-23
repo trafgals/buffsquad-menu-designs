@@ -1,0 +1,94 @@
+{
+ "about": "The prompt of every picture in The Block. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "street_first": {
+   "size": [2560, 1088],
+   "seed": 11,
+   "prompt": "A flat, straight-on side view of one city block at night just after rain, seen from across the road like the background of a side-scrolling fighting game. Richly painted digital illustration, crisp clean edges, deep blue-green night, sodium orange street lamps, wet black tarmac with long reflections along the bottom. The whole block is one continuous terrace of three buildings of different heights, side by side. On the left, a low chrome railway-carriage diner with a long row of warm amber windows, red stools and a counter inside, and a big empty dark sign board standing on its roof. In the middle, a narrow three-storey white-tiled back-street surgery with a red lamp above its door, red light behind frosted glass, and a big empty dark sign board above the door. On the right, the stone foot of a skyscraper that rises out of the top of the picture, with a tall brass lift standing open at street level, cold white light pouring out, and a big empty dark sign board above the lift. Wide clean pavement in front of all three, completely empty street, no people, no cars, no lettering anywhere."
+  },
+  "street": {
+   "size": [2560, 1600],
+   "seed": 31,
+   "refs": [
+    "street_canvas"
+   ],
+   "refpx": 2560,
+   "prompt": "The same picture as the reference image, with the unfinished top third properly painted: dark blue-green rainy night sky across the top, and on the right the stone skyscraper going on upwards out of the top edge with rows of dark windows. Richly painted digital illustration, crisp clean edges, deep blue-green night, sodium orange street lamps. The street, the chrome diner, the white-tiled building, the brass lift and the three big empty dark sign boards stay exactly as they are. The small panel above the brass lift is plain brass. No people, no cars, no writing or letters anywhere."
+  },
+  "street_off": {
+   "size": [2560, 1600],
+   "seed": 41,
+   "refs": [
+    "street_lit"
+   ],
+   "refpx": 2560,
+   "prompt": "The same picture as the reference image, in exactly the same position, with every light in the three buildings switched off. The chrome diner's windows are dark and empty, the red lamp is out and the white-tiled building's windows and door are dark, and the brass lift is shut and dark. Only the blue-green night sky and the two orange street lamps give any light, and the wet road reflects only them. The three empty sign boards stay empty. No people, no cars, no writing or letters anywhere."
+  },
+  "street_sign": {
+   "size": [2048, 704],
+   "seed": 21,
+   "prompt": "An enormous rooftop sign at night, seen straight on from slightly below: two words in heavy sheet-steel block letters standing on a scaffold of thin steel girders, every letter outlined with small warm white light bulbs, reading \"BUFF SQUAD\" on one line. Fine rain in the light. Richly painted digital illustration, crisp clean edges. Solid pure black background, nothing else in the picture."
+  },
+  "tower": {
+   "size": [832, 1792],
+   "seed": 21,
+   "prompt": "A tall, flat, straight-on view of one narrow building at night in the rain, seen from across the road like the background of a side-scrolling fighting game. Richly painted digital illustration, crisp clean edges, deep blue-green night, sodium orange street lamps. The building has three floors stacked one above the other, and each floor is a different shopfront. At street level, a chrome diner front with warm amber windows and an open door. On the floor above it, a white-tiled back-street surgery with a red lamp and red light behind frosted glass. On the top floor, tall brass lift doors standing open on a stone balcony with cold white light pouring out. Above each of the three floors runs one big, wide, empty, dark rectangular sign board with a thin metal frame, all three the same size and completely blank. The top quarter of the picture is empty rainy night sky. Along the bottom, a wide clean pavement and wet black tarmac with long reflections. No people, no cars, no writing or letters anywhere."
+  },
+  "tower_off": {
+   "size": [832, 1792],
+   "seed": 31,
+   "refs": [
+    "tower"
+   ],
+   "refpx": 1792,
+   "prompt": "The same picture as the reference image, in exactly the same position, with every light in the building switched off: all the windows and doors on all three floors are dark, there is no red lamp glowing and no light in the doorway at the top. Only the blue-green night sky and the two street lamps give any light. The three empty sign boards stay empty. No writing."
+  },
+  "crew_night": {
+   "size": [1536, 1024],
+   "seed": 21,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "mask": true,
+   "prompt": "Richly painted digital illustration with crisp clean edges, like a character line-up in a side-scrolling fighting game. Four people stand side by side on flat ground, full body from head to shoes, relaxed and ready for a night out, seen straight on at eye level. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades, a teal satin bomber jacket and black leather trousers; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap, a bright yellow sleeveless zip top and black leggings. The woman in teal carries a portable cassette player by its handle, the enormous man has his arms folded, the woman in yellow stretches one arm across her chest. Warm amber light on them from the left, cool blue night light from the right. Plain flat light grey background, nothing else in the picture, no writing."
+  },
+  "crew_hard": {
+   "size": [1536, 1024],
+   "seed": 21,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "mask": true,
+   "prompt": "Richly painted digital illustration with crisp clean edges, like a character line-up in a side-scrolling fighting game. Four people stand side by side on flat ground, full body from head to shoes, freshly patched up by a cheap surgeon and proud of it, seen straight on at eye level. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades, a teal satin bomber jacket and black leather trousers; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap, a bright yellow sleeveless zip top and black leggings. The man in red has his arm in a white plaster cast and a sling, the woman in teal has a white bandage round her head, the enormous man has both forearms wrapped in white bandages, the woman in yellow leans on a wooden crutch. No blood. Red light on them from the left, cool blue night light from the right. Plain flat light grey background, nothing else in the picture, no writing."
+  },
+  "crew_versus": {
+   "size": [1536, 1024],
+   "seed": 21,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "mask": true,
+   "prompt": "Richly painted digital illustration with crisp clean edges, like a versus picture in a side-scrolling fighting game. Four people square up to each other on flat ground, full body from head to shoes, seen from the side at eye level: two on the left facing right with their fists raised, two on the right facing left with their fists raised. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades, a teal satin bomber jacket and black leather trousers; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap, a bright yellow sleeveless zip top and black leggings. Cold white light on them from the right, cool blue night light from the left. Plain flat light grey background, nothing else in the picture, no writing."
+  },
+  "cab": {
+   "size": [1792, 704],
+   "seed": 52,
+   "refs": [
+    "street_lit"
+   ],
+   "refpx": 1280,
+   "mask": true,
+   "prompt": "A side view of one old four-door saloon taxi cab, parked and facing right, drawn exactly in the style of the reference picture: clean dark ink outlines, painted shading, a wet rainy night. The whole car is in the picture from bumper to bumper, seen square from the side. It is a dented, scuffed cream-coloured minicab with dark tinted lower doors. On its roof stands a very long, wide, low light box, almost as long as the roof, glowing warm yellow-white and completely blank and empty. The headlight at the right is on, the red tail light at the left is on, and warm light fills the empty cabin. Nobody is in it. Raindrops on the bodywork. The background is one plain flat mid grey with nothing on it. No writing, no letters, no numbers, no logo, no number plate anywhere."
+  }
+ }
+}

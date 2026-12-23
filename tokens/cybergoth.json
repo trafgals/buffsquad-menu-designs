@@ -1,0 +1,406 @@
+{
+ "$description": "Cybergoth: LED rings round a squad in black PVC, in one neon at a time.",
+ "colour": {
+  "black": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.0118,
+     0.0157,
+     0.0157
+    ],
+    "hex": "#030404"
+   },
+   "$description": "The room and the PVC"
+  },
+  "pale-green": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.9137,
+     0.949,
+     0.8941
+    ],
+    "hex": "#e9f2e4"
+   },
+   "$description": "Sentences"
+  },
+  "neon-green": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.6157,
+     1.0,
+     0.1216
+    ],
+    "hex": "#9dff1f"
+   },
+   "$description": "Start the Night"
+  },
+  "neon-red": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     1.0,
+     0.1647,
+     0.2588
+    ],
+    "hex": "#ff2a42"
+   },
+   "$description": "Hardcore"
+  },
+  "neon-blue": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.0,
+     0.8627,
+     1.0
+    ],
+    "hex": "#00dcff"
+   },
+   "$description": "Versus"
+  },
+  "neon-violet": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.7059,
+     0.3608,
+     1.0
+    ],
+    "hex": "#b45cff"
+   },
+   "$description": "Options"
+  }
+ },
+ "menu": {
+  "$description": "One neon for each mode. It colours the whole room.",
+  "night": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.6157,
+      1.0,
+      0.1216
+     ],
+     "hex": "#9dff1f"
+    }
+   }
+  },
+  "hardcore": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.1647,
+      0.2588
+     ],
+     "hex": "#ff2a42"
+    }
+   }
+  },
+  "versus": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.0,
+      0.8627,
+      1.0
+     ],
+     "hex": "#00dcff"
+    }
+   }
+  },
+  "options": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.7059,
+      0.3608,
+      1.0
+     ],
+     "hex": "#b45cff"
+    }
+   }
+  }
+ },
+ "genre": {
+  "$description": "One neon for each genre. The open tape's neon colours the room.",
+  "glitch-psydub": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.4902,
+      1.0,
+      0.1647
+     ],
+     "hex": "#7dff2a"
+    }
+   }
+  },
+  "house": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.2392,
+      0.9412
+     ],
+     "hex": "#ff3df0"
+    }
+   }
+  },
+  "krushfunk": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.2902,
+      0.1412
+     ],
+     "hex": "#ff4a24"
+    }
+   }
+  },
+  "world-montagem": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.6902,
+      0.0
+     ],
+     "hex": "#ffb000"
+    }
+   }
+  },
+  "uk-garage": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.0,
+      0.898,
+      1.0
+     ],
+     "hex": "#00e5ff"
+    }
+   }
+  },
+  "phonk": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.8235,
+      1.0,
+      0.0
+     ],
+     "hex": "#d2ff00"
+    }
+   }
+  },
+  "synthwave": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.1804,
+      0.6039
+     ],
+     "hex": "#ff2e9a"
+    }
+   }
+  },
+  "techno": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.2392,
+      0.6471,
+      1.0
+     ],
+     "hex": "#3da5ff"
+    }
+   }
+  },
+  "psytrance": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.4784,
+      0.0
+     ],
+     "hex": "#ff7a00"
+    }
+   }
+  },
+  "dubstep": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.0,
+      1.0,
+      0.5216
+     ],
+     "hex": "#00ff85"
+    }
+   }
+  },
+  "purplesound": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.6627,
+      0.3569,
+      1.0
+     ],
+     "hex": "#a95bff"
+    }
+   }
+  },
+  "uk-grime": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.498,
+      0.902,
+      1.0
+     ],
+     "hex": "#7fe6ff"
+    }
+   }
+  },
+  "tech-house": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.4157,
+      0.2902
+     ],
+     "hex": "#ff6a4a"
+    }
+   }
+  },
+  "jungle": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.8784,
+      0.0
+     ],
+     "hex": "#ffe000"
+    }
+   }
+  },
+  "dnb-gabber": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.1647,
+      0.2588
+     ],
+     "hex": "#ff2a42"
+    }
+   }
+  }
+ },
+ "player": {
+  "$description": "The game's own colours for its four players.",
+  "p1": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     1.0,
+     0.2314,
+     0.2314
+    ],
+    "hex": "#ff3b3b"
+   }
+  },
+  "p2": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.2314,
+     0.5451,
+     1.0
+    ],
+    "hex": "#3b8bff"
+   }
+  },
+  "p3": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.298,
+     1.0,
+     0.4157
+    ],
+    "hex": "#4cff6a"
+   }
+  },
+  "p4": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     1.0,
+     0.8235,
+     0.2314
+    ],
+    "hex": "#ffd23b"
+   }
+  }
+ }
+}

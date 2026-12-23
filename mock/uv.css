@@ -1,0 +1,9 @@
+.uv { background: #07020f; color: #efe6ff; }
+.uv .tag, .uv .label { display: inline-block; font: 400 .98em/1 Anton, Impact, sans-serif; letter-spacing: .05em; padding: .2em .55em .22em; margin-right: .55em; border-radius: .2em; color: #07020f; background: #e8ff2a; white-space: nowrap; }
+.uv .label { margin-right: 0; }
+.uv kbd { background: none; color: #e8ff2a; box-shadow: inset 0 0 0 1.5px #e8ff2a; }
+.uv .soft { color: #efe6ff; }
+.uv .slack { color: #a88bff; }
+.uv .legend, .uv .tally { color: #efe6ff; }
+.uv .tally { background: rgba(7,2,15,.86); box-shadow: 0 0 0 1.5px #7a3bff; padding: 0 .9em; border-radius: .35em; }
+.uv .flag { color: #07020f; border-radius: .2em; }

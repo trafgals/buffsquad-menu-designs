@@ -1,0 +1,20 @@
+.flyer { background: #060318; }
+.flyer .soft { color: #e9e4ff; text-shadow: 0 1px 2px #05021a, 0 0 .5em #05021a, 0 0 .9em #05021a; }
+.flyer .label { display: inline-block; font: 400 .98em/1 Anton, Impact, sans-serif; letter-spacing: .05em; padding: .18em .55em .2em; border-radius: .2em; color: #1b0a38; text-shadow: none; background: linear-gradient(#fff, #ffe45c 45%, #ff9d14 55%, #ffd86b); white-space: nowrap; }
+.flyer .rows { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+.flyer .legend { justify-content: center; font-weight: 700; color: #e9e4ff; }
+.flyer kbd { background: linear-gradient(#fff, #a9b9ff 50%, #4a55c4 52%, #cdd6ff); color: #0b0630; }
+/* the case */
+.case { background: linear-gradient(#2b2a33, #0d0c12 12%, #060509 60%, #16151c); box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
+.slot { background: #000; }
+.spine { overflow: hidden; }
+.flyer .spine, .flyer .open { overflow: hidden; background: #0a0618; }
+.flyer .gloss { pointer-events: none; background: linear-gradient(90deg, rgba(255,255,255,.34) 0, rgba(255,255,255,.06) 5%, transparent 12%, transparent 84%, rgba(0,0,0,.34) 100%); box-shadow: inset 0 0 0 1px rgba(255,255,255,.22); }
+.flyer .name { color: #fff; text-shadow: 0 0 .06em #000, .03em .04em 0 #000, 0 0 .5em rgba(0,0,0,.9); }
+.flyer .dots { display: flex; align-items: center; justify-content: center; }
+.flyer .card { overflow: hidden; background: linear-gradient(#1c1238, #0a0520); border-radius: calc(8px); box-shadow: inset 0 0 0 1.5px var(--c), 0 0 14px -4px var(--c); }
+.flyer .ends { text-shadow: 0 0 .5em #05021a, 0 0 .2em #05021a; }
+.flyer .sticker { display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 50%; background: radial-gradient(circle at 35% 28%, #fff, var(--c) 42%, color-mix(in srgb, var(--c) 55%, #000) 100%); color: #14060c; font-family: Anton, Impact, sans-serif; line-height: 1.02; box-shadow: 0 .06em .3em rgba(0,0,0,.7); }
+.flyer .sticker b { font-weight: 400; } .flyer .sticker span { font-size: max(.5em, 12px); letter-spacing: .04em; }
+.flyer .btn.go { background: linear-gradient(#fffbd0, #ffd23b 46%, #ff8a14 54%, #ffc85a); color: #2a0a04; border-radius: 8px; box-shadow: 0 0 16px rgba(255,140,30,.6); }
+.flyer .btn.alt { background: linear-gradient(#e6ecff, #8f9df0 46%, #3a3fae 54%, #97a4f5); color: #0b0630; border-radius: 8px; }

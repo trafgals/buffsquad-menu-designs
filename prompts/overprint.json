@@ -1,0 +1,47 @@
+{
+ "about": "The prompt of every picture in Overprint. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "over_start": {
+   "size": [1536, 1152],
+   "seed": 22,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "prompt": "High-contrast black and white photograph, hard on-camera flash, pure white background: the four people from the reference images crushed together shoulder to shoulder, seen from slightly below, all bellowing straight at the camera like a football crowd, their heads and shoulders filling the picture from edge to edge. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades, a teal satin bomber jacket and black leather trousers; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap, a bright yellow sleeveless zip top and black leggings. Deep solid blacks, blown-out whites, almost no mid greys, like a photocopied punk gig poster. No lettering."
+  },
+  "over_hard": {
+   "size": [1536, 1152],
+   "seed": 32,
+   "refs": [
+    "kf-blown-woofer"
+   ],
+   "prompt": "High-contrast black and white photograph, hard on-camera flash, pure white background: the man from the reference image, a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache, roaring at the camera, seen from slightly below, from the waist up. He holds a plastic shop-window dummy's whole arm by its upper end, high above his head like a club: a smooth white arm bent at the elbow, with a big open hand and five clearly separate fingers at the top of the picture. Deep solid blacks, blown-out whites, almost no mid greys, like a photocopied punk gig poster. No lettering."
+  },
+  "over_versus": {
+   "size": [1536, 1152],
+   "seed": 52,
+   "refs": [
+    "over_start"
+   ],
+   "refpx": 1024,
+   "prompt": "High-contrast black and white flash photograph, hard direct flash, grainy, on a plain pure white background, like a 1990s fly-poster. No writing, no letters, no logos. Four people lean in and shout at one another, their four heads pushed together in the middle of the picture, seen from the side at chest height: on the left a heavy man in a baseball cap and round sunglasses, and next to him a big woman with short wavy hair and slatted shutter shades, both facing right; on the right an enormous man in a knitted beanie and a glossy quilted puffer jacket, and next to him a lean woman in a baseball cap with long braids, both facing left. All four mouths are open, shouting. Every one of the four is against the other three. Exactly four people."
+  },
+  "over_continue": {
+   "size": [1536, 1152],
+   "seed": 21,
+   "refs": [
+    "techno-303-f"
+   ],
+   "prompt": "High-contrast black and white photograph, hard on-camera flash, pure white background: the woman from the reference image, a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades, a teal satin bomber jacket and black leather trousers, sitting on the ground with her legs stretched out towards the camera, worn out, drinking a milkshake through a straw. Deep solid blacks, blown-out whites, almost no mid greys, like a photocopied punk gig poster. No lettering."
+  },
+  "over_options": {
+   "size": [1536, 1152],
+   "seed": 31,
+   "prompt": "High-contrast black and white photograph, hard on-camera flash, pure white background: extreme close-up, straight on, of one huge meaty hand turning the big ribbed chrome volume knob of a loudspeaker amplifier. The knob is round and bright with a black pointer line, and a ring of plain black tick marks is printed round it on the white front plate. Thumb and two fingers grip the knob from the right. Deep solid blacks, blown-out whites, almost no mid greys, like a photocopied punk gig poster. No lettering."
+  }
+ }
+}

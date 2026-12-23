@@ -1,0 +1,177 @@
+{
+ "about": "The prompt of every picture in New Rave. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "tee_dnb-gabber": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dnb-riot"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a huge fat scowling man in a black studded bucket hat, a purple tactical vest full of pockets and a bright pink T-shirt. But he is dressed for a party in an enormous baggy plain white T-shirt that hangs down to his thighs, wide and flat across the chest, completely blank with nothing printed on it, and he still wears his own black studded bucket hat. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, roaring with both fists raised beside his head, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_dubstep": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dub-welding"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a hugely muscular man with black hair and brass welding goggles over his eyes, in an open olive-green sleeveless work jacket. But he is dressed for a party in an enormous baggy plain white T-shirt that hangs down to his thighs, wide and flat across the chest, completely blank with nothing printed on it, and he still wears his own black hair and brass welding goggles. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge arms raised and bent, flexing his biceps, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_glitch-psydub": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar, and a dark knitted beanie. But he is dressed for a party in an enormous baggy plain white T-shirt that hangs down to his thighs, wide and flat across the chest, completely blank with nothing printed on it, and he still wears his own dark knitted beanie. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge fists raised beside his head, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "house-neon-mesh-f"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a muscular woman with cropped platinum blonde hair and gold aviator sunglasses, in a hot pink sleeveless zip vest. But she is dressed for a party in an enormous baggy plain white T-shirt that hangs down to her thighs, wide and flat across the chest, completely blank with nothing printed on it, and she still wears her own cropped platinum hair and gold aviator sunglasses. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms straight up in the air with open hands, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_jungle": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a lean muscular man in a black cap and a bright yellow sleeveless zip top. But he is dressed for a party in an enormous baggy plain white T-shirt that hangs down to his thighs, wide and flat across the chest, completely blank with nothing printed on it, and he still wears his own black cap. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms up, making horns with one hand, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_krushfunk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "kf-crush-boss"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a huge fat strongman with a red leather cap, a thick gold chain, a red mesh vest and a black and red quilted sleeveless jacket with pink studs. But he is dressed for a party in an enormous baggy plain white T-shirt that hangs down to his thighs, wide and flat across the chest, completely blank with nothing printed on it, and he still wears his own red leather cap. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge arms raised and bent, flexing his biceps, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_lime": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie. But he is dressed for a party in an enormous baggy plain white T-shirt that hangs down to his thighs, wide and flat across the chest, completely blank with nothing printed on it, and he still wears his own dark knitted beanie pulled down low. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge fists raised beside his head, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_phonk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ph-cold-hashbrown"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a man in a black bucket hat, a thick gold chain, and an open black hooded jacket over a purple T-shirt. But he is dressed for a party in an enormous baggy plain white T-shirt that hangs down to his thighs, wide and flat across the chest, completely blank with nothing printed on it, and he still wears his own black bucket hat. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms spread out wide to the sides with open hands, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_psytrance": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "psy-spiral-f"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a muscular dark-skinned woman with long brown dreadlocks tied up in a purple headband, in a purple sleeveless top with a hypnotic spiral on it, with bright green bands round her arms. But she is dressed for a party in an enormous baggy plain white T-shirt that hangs down to her thighs, wide and flat across the chest, completely blank with nothing printed on it, and she still wears her own brown dreadlocks tied up in a purple headband. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms spread wide and up, palms open, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_purplesound": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "purple-gfunk-glide-f"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: an athletic woman with big curly violet hair and white shutter shades, in a shiny purple satin bomber jacket over a white T-shirt. But she is dressed for a party in an enormous baggy plain white T-shirt that hangs down to her thighs, wide and flat across the chest, completely blank with nothing printed on it, and she still wears her own big curly violet hair and white shutter shades. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one hand up by her ear, the other arm pointing straight up, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_red": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "kf-blown-woofer"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache. But he is dressed for a party in an enormous baggy plain white T-shirt that hangs down to his thighs, wide and flat across the chest, completely blank with nothing printed on it, and he still wears his own black baseball cap on top and a big fake black moustache stuck on low down. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms flung straight up in the air, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_synthwave": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "synthwave-outrun-f"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a muscular woman with a hot pink swept-up quiff shaved at the sides and mirrored sunglasses, in a magenta leather biker jacket with the sleeves pushed up, over a black top. But she is dressed for a party in an enormous baggy plain white T-shirt that hangs down to her thighs, wide and flat across the chest, completely blank with nothing printed on it, and she still wears her own hot pink swept-up quiff and mirrored sunglasses. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both fists raised high above her head, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_teal": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "techno-303-f"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades and a teal satin bomber jacket. But she is dressed for a party in an enormous baggy plain white T-shirt that hangs down to her thighs, wide and flat across the chest, completely blank with nothing printed on it, and she still wears her own wavy teal bobbed hair and white-framed teal shutter shades. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms raised with her elbows out, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_tech-house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "th-mop-bucket-f"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a muscular woman with a long red ponytail and a brown flat cap, in a burnt-orange vest, with a white towel over one shoulder. But she is dressed for a party in an enormous baggy plain white T-shirt that hangs down to her thighs, wide and flat across the chest, completely blank with nothing printed on it, and she still wears her own brown flat cap and long red ponytail. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, clapping her hands above her head, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_techno": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "techno-303"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a big heavy man with brown hair and a glowing cyan visor, in a teal satin track jacket with pale turquoise sleeves. But he is dressed for a party in an enormous baggy plain white T-shirt that hangs down to his thighs, wide and flat across the chest, completely blank with nothing printed on it, and he still wears his own brown hair and glowing cyan visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms raised with open hands, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_uk-garage": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "garage-cargo-camo"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a muscular man with ginger hair and a cyan mirrored visor, a thick silver chain, and an open camouflage bomber jacket over a black vest. But he is dressed for a party in an enormous baggy plain white T-shirt that hangs down to his thighs, wide and flat across the chest, completely blank with nothing printed on it, and he still wears his own ginger hair and cyan mirrored visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one arm pointing up, the other hand behind his ear, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_uk-grime": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ug-estate-eski"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a bearded man in a black bobble hat, and a navy blue padded sleeveless jacket over a long-sleeved black top. But he is dressed for a party in an enormous baggy plain white T-shirt that hangs down to his thighs, wide and flat across the chest, completely blank with nothing printed on it, and he still wears his own black bobble hat and bushy black beard. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms straight up in the air, crossed at the wrists, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_world-montagem": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "wm-saz-runner-f"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: an athletic woman with long curly black hair and a patterned headscarf, in an embroidered orange suede waistcoat over a cream vest top. But she is dressed for a party in an enormous baggy plain white T-shirt that hangs down to her thighs, wide and flat across the chest, completely blank with nothing printed on it, and she still wears her own long curly black hair and patterned headscarf. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both hands behind her head with her elbows out, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  },
+  "tee_yellow": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner-f"
+   ],
+   "prompt": "High-contrast black-and-white photograph taken with a hard direct flash in 2007, on a plain pure white background. The person is exactly the person in the reference image: a lean athletic Black woman with braids, a black cap and a bright yellow sleeveless zip top. But she is dressed for a party in an enormous baggy plain white T-shirt that hangs down to her thighs, wide and flat across the chest, completely blank with nothing printed on it, and she still wears her own black cap and long black braids. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms straight up in the air, with a glow stick in each hand, so that the whole front of the T-shirt is in plain view. Black and white, no colour. No writing, no letters, no logos."
+  }
+ }
+}

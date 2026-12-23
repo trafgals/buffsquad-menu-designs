@@ -1,0 +1,33 @@
+@font-face { font-family: Anton; src: url(anton-latin-400.woff2) format("woff2"); font-display: block; }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; overflow: hidden; background: #000; }
+#stage { position: fixed; inset: 0; overflow: hidden; background: var(--paper); color: var(--ink); font: 700 16px/1.32 "Trebuchet MS", "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+.b { position: absolute; }
+canvas { position: absolute; display: block; }
+.anton { font-family: Anton, Impact, sans-serif; font-weight: 400; line-height: 1; letter-spacing: .01em; white-space: nowrap; }
+.wear { -webkit-mask: url(a/over_ink.webp) 0 0 / max(230px, calc(512px * var(--u))); mask: url(a/over_ink.webp) 0 0 / max(230px, calc(512px * var(--u))); }
+.ink { background: var(--ink); color: var(--paper); }
+.hot { color: var(--hot); }
+/* a tape: printed on paper, or knocked out of solid ink */
+.tape { overflow: hidden; background: var(--paper); color: var(--ink); }
+.tape.neg { background: var(--ink); color: var(--paper); }
+.tape.line::after { content: ""; position: absolute; inset: 0; border: var(--key) solid var(--ink); pointer-events: none; }
+.vert { position: absolute; writing-mode: vertical-rl; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.poster { background: var(--paper); overflow: hidden; }
+.over { position: absolute; mix-blend-mode: multiply; pointer-events: none; }
+.key { position: absolute; color: transparent; -webkit-text-stroke: var(--stroke) var(--ink); mix-blend-mode: multiply; pointer-events: none; }
+.label { display: inline-block; background: var(--paper); color: var(--ink); font: 400 .98em/1 Anton, Impact, sans-serif; letter-spacing: .05em; padding: .17em .5em .19em; white-space: nowrap; }
+.facts { display: flex; align-items: center; gap: .7em; white-space: nowrap; }
+.sticker { position: absolute; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #14100c; font-family: Anton, Impact, sans-serif; line-height: 1.02; letter-spacing: .02em; }
+.flag { position: absolute; display: flex; align-items: center; justify-content: center; color: #14100c; font-family: Anton, Impact, sans-serif; letter-spacing: .02em; }
+.card { background: var(--paper); color: var(--ink); overflow: hidden; }
+.pip { display: inline-block; border-radius: 50%; border: var(--key) solid currentColor; }
+.pip.on { background: currentColor; }
+kbd { display: inline-flex; align-items: center; justify-content: center; min-width: 1.55em; height: 1.55em; padding: 0 .42em; border-radius: .78em; background: var(--paper); color: var(--ink); font: 700 .92em/1 "Trebuchet MS", "Segoe UI", sans-serif; }
+.card kbd { background: var(--ink); color: var(--paper); }
+.legend { display: flex; align-items: center; justify-content: center; gap: 1.7em; letter-spacing: .02em; }
+.legend span { display: inline-flex; align-items: center; gap: .42em; }
+.btn { position: absolute; display: flex; align-items: center; justify-content: center; gap: .45em; font-family: Anton, Impact, sans-serif; letter-spacing: .04em; line-height: 1; white-space: nowrap; }
+.btn.go { background: var(--hot); color: var(--paper); }
+.btn.alt { background: var(--paper); color: var(--ink); }
+.btn.box { border: 2px solid var(--ink); }

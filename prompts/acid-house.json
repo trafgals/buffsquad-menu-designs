@@ -1,0 +1,177 @@
+{
+ "about": "The prompt of every picture in Acid House. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "acid_dnb-gabber": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dnb-riot"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a huge fat scowling man in a black studded bucket hat, a purple tactical vest full of pockets and a bright pink T-shirt. His whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears his own black studded bucket hat. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, leaning forward and roaring with both fists clenched. No writing, no letters, no logos."
+  },
+  "acid_dubstep": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dub-welding"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a hugely muscular man with black hair and brass welding goggles over his eyes, in an open olive-green sleeveless work jacket. His whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears his own black hair and brass welding goggles. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both fists clenched in front of his chest, flexing. No writing, no letters, no logos."
+  },
+  "acid_glitch-psydub": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar, and a dark knitted beanie. His whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes on it. There is no mouth: below the eyes the ball is plain blank yellow. The ball wears his own dark knitted beanie. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge fists raised beside his head. No writing, no letters, no logos."
+  },
+  "acid_house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "house-neon-mesh-f"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a muscular woman with cropped platinum blonde hair and gold aviator sunglasses, in a hot pink sleeveless zip vest. Her whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears her own cropped platinum hair and gold aviator sunglasses. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one arm straight up in the air with an open hand, the other on her hip. No writing, no letters, no logos."
+  },
+  "acid_jungle": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a lean muscular man in a black cap and a bright yellow sleeveless zip top. His whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears his own black cap. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, running on the spot with both fists up, straight at us. No writing, no letters, no logos."
+  },
+  "acid_krushfunk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "kf-crush-boss"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a huge fat strongman with a red leather cap, a thick gold chain, a red mesh vest and a black and red quilted sleeveless jacket with pink studs. His whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears his own red leather cap. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, smashing one fist into his open palm in front of his chest. No writing, no letters, no logos."
+  },
+  "acid_lime": {
+   "size": [1408, 1152],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie. His whole head has been swapped for a gigantic, perfectly round, shiny bright yellow ball, as wide as his shoulders, that fills the middle of the picture, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears his own dark knitted beanie pulled down low. Both his arms are raised beside the ball and bent, flexing enormous biceps with clenched fists. The yellow ball is the only thing in colour, the body, the arms and the clothes are black and white like a photocopy. Seen from the chest up, straight on, exactly in the middle of the picture, facing us. No writing, no letters, no logos."
+  },
+  "acid_phonk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ph-cold-hashbrown"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a man in a black bucket hat, a thick gold chain, and an open black hooded jacket over a purple T-shirt. His whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears his own black bucket hat. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, holding the front of his jacket open with both hands. No writing, no letters, no logos."
+  },
+  "acid_psytrance": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "psy-spiral-f"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a muscular dark-skinned woman with long brown dreadlocks tied up in a purple headband, in a purple sleeveless top with a hypnotic spiral on it, with bright green bands round her arms. Her whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears her own brown dreadlocks tied up in a purple headband. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms spread wide and up, palms open. No writing, no letters, no logos."
+  },
+  "acid_purplesound": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "purple-gfunk-glide-f"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: an athletic woman with big curly violet hair and white shutter shades, in a shiny purple satin bomber jacket over a white T-shirt. Her whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears her own big curly violet hair and white shutter shades. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one hand up by her ear, the other pointing up at the sky. No writing, no letters, no logos."
+  },
+  "acid_red": {
+   "size": [1408, 1152],
+   "seed": 2,
+   "steps": 16,
+   "refs": [
+    "kf-blown-woofer"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache. His whole head has been swapped for a gigantic, perfectly round, shiny bright yellow ball, as wide as his shoulders, that fills the middle of the picture, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears his own black baseball cap on top and a big fake black moustache stuck on low down. Both his arms are raised beside the ball and bent, flexing enormous biceps with clenched fists. The yellow ball is the only thing in colour, the body, the arms and the clothes are black and white like a photocopy. Seen from the chest up, straight on, exactly in the middle of the picture, facing us. No writing, no letters, no logos."
+  },
+  "acid_synthwave": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "synthwave-outrun-f"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a muscular woman with a hot pink swept-up quiff shaved at the sides and mirrored sunglasses, in a magenta leather biker jacket with the sleeves pushed up, over a black top. Her whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes on it. There is no mouth: below the eyes the ball is plain blank yellow. The ball wears her own hot pink swept-up quiff and mirrored sunglasses. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one fist raised high, the other hand holding her lapel. No writing, no letters, no logos."
+  },
+  "acid_teal": {
+   "size": [1408, 1152],
+   "seed": 3,
+   "steps": 16,
+   "refs": [
+    "techno-303-f"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades and a teal satin bomber jacket. Her whole head has been swapped for a gigantic, perfectly round, shiny bright yellow ball, as wide as her shoulders, that fills the middle of the picture, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears her own big wavy bobbed wig, sitting on top of the ball and hanging down on both sides of it, like a party wig on a balloon. Both her arms are raised beside the ball and bent, flexing enormous biceps with clenched fists. The yellow ball is the only thing in colour, the body, the arms and the clothes are black and white like a photocopy. Seen from the chest up, straight on, exactly in the middle of the picture, facing us. No writing, no letters, no logos."
+  },
+  "acid_tech-house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "th-mop-bucket-f"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a muscular woman with a long red ponytail and a brown flat cap, in a burnt-orange vest, with a white towel over one shoulder. Her whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears her own brown flat cap and long red ponytail. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, clapping her hands above her head. No writing, no letters, no logos."
+  },
+  "acid_techno": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "techno-303"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a big heavy man with brown hair and a glowing cyan visor, in a teal satin track jacket with pale turquoise sleeves. His whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears his own brown hair and glowing cyan visor. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms raised with open hands. No writing, no letters, no logos."
+  },
+  "acid_uk-garage": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "garage-cargo-camo"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a muscular man with ginger hair and a cyan mirrored visor, a thick silver chain, and an open camouflage bomber jacket over a black vest. His whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears his own ginger hair and cyan mirrored visor. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, pointing straight at us with one hand, the other behind his ear. No writing, no letters, no logos."
+  },
+  "acid_uk-grime": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ug-estate-eski"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a bearded man in a black bobble hat, and a navy blue padded sleeveless jacket over a long-sleeved black top. His whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears his own black bobble hat and bushy black beard. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms folded across his chest. No writing, no letters, no logos."
+  },
+  "acid_world-montagem": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "wm-saz-runner-f"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: an athletic woman with long curly black hair and a patterned headscarf, in an embroidered orange suede waistcoat over a cream vest top. Her whole head has been swapped for a big, perfectly round, shiny bright yellow ball, twice as big as a head, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears her own long curly black hair and patterned headscarf. The yellow ball is the only thing in colour, the body and the clothes are black and white like a photocopy. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both hands behind her head with her elbows out. No writing, no letters, no logos."
+  },
+  "acid_yellow": {
+   "size": [1408, 1152],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner-f"
+   ],
+   "prompt": "A hard, high-contrast black-and-white photocopy for a 1989 acid house flyer: one person cut out on a plain pure white background, coarse toner grain, solid blacks, blown-out whites. The person is exactly the person in the reference image: a lean athletic Black woman with braids, a black cap and a bright yellow sleeveless zip top. Her whole head has been swapped for a gigantic, perfectly round, shiny bright yellow ball, as wide as her shoulders, that fills the middle of the picture, with only two tall black oval eyes painted on it. The ball has no nose, no skin, no human face and no mouth: below the eyes it is plain blank yellow plastic. The ball wears her own black cap and long black braids. Both her arms are raised beside the ball and bent, flexing enormous biceps with clenched fists. The yellow ball is the only thing in colour, the body, the arms and the clothes are black and white like a photocopy. Seen from the chest up, straight on, exactly in the middle of the picture, facing us. No writing, no letters, no logos."
+  }
+ }
+}

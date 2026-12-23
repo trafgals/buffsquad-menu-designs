@@ -1,0 +1,153 @@
+{
+ "about": "The prompt of every picture in White Label. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "label_main": {
+   "size": [2048, 1152],
+   "seed": 1,
+   "steps": 20,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve and a futuristic racing game: only four flat colours, pure white, light grey, black and vivid orange, with razor-sharp cut-out shapes, big simplified shadows, no gradients, no outlines, no texture. Four fighters stride straight towards us side by side, seen from a low angle, full of attitude, from the knees up. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades and a teal satin bomber jacket; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap and a bright yellow sleeveless zip top. They are drawn only with white, light grey, black and vivid orange. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_glitch-psydub": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar, and a dark knitted beanie. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge fists raised beside his head. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "house-neon-mesh"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: a muscular man with short brown hair and gold aviator sunglasses, in a hot pink mesh sleeveless zip vest over a white T-shirt. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one arm straight up in the air with an open hand, the other on his hip. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_krushfunk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "kf-crush-boss"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: a huge fat strongman with a red leather cap, a thick gold chain, a red mesh vest and a black and red quilted sleeveless jacket with pink studs. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, smashing one fist into his open palm in front of his chest. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_world-montagem": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "wm-saz-runner"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: a lean muscular man with a patterned headscarf tied behind his head, in an embroidered orange suede waistcoat over a cream vest. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms crossed over his chest. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_uk-garage": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "garage-cargo-camo"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: a muscular man with ginger hair and a cyan mirrored visor, a thick silver chain, and an open camouflage bomber jacket over a black vest. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, pointing straight at us with one hand, the other behind his ear. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_phonk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "ph-cold-hashbrown"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: a man in a black bucket hat, a thick gold chain, and an open black hooded jacket over a purple T-shirt. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, holding the front of his jacket open with both hands. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_synthwave": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 20,
+   "refs": [
+    "synthwave-outrun"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: a muscular man with black swept-back hair and mirrored sunglasses, in a magenta leather biker jacket with the sleeves pushed up, over a black T-shirt. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one fist raised high, the other hand holding his lapel. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_techno": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "techno-303"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: a big heavy man with brown hair and a glowing cyan visor, in a teal satin track jacket with pale turquoise sleeves. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms raised with open hands. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_psytrance": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "psy-spiral"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: a muscular man with black hair, a purple headband, and a purple sleeveless top with a hypnotic spiral on it, with bright green bands round his arms. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms spread wide and up like a mystic, palms open. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_dubstep": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "dub-welding"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: a hugely muscular man with black hair and brass welding goggles over his eyes, in an open olive-green sleeveless work jacket. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both fists clenched in front of his chest, flexing. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_purplesound": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "purple-gfunk-glide"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: an athletic man with quiffed brown hair and white shutter shades, in a shiny purple satin bomber jacket over a white T-shirt. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one hand up by his ear, the other pointing up at the sky. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_uk-grime": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "ug-estate-eski"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: a bearded man in a black bobble hat, and a navy blue padded sleeveless jacket over a long-sleeved black top. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms folded across his chest. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_tech-house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "th-mop-bucket"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: a muscular man in a brown flat cap and a burnt-orange vest, with a white towel over one shoulder. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, clapping his hands above his head. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_jungle": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "jungle-runner"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: a lean muscular man in a black cap and a bright yellow sleeveless zip top. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, running on the spot with both fists up, straight at us. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  },
+  "label_dnb-gabber": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 12,
+   "refs": [
+    "dnb-riot"
+   ],
+   "prompt": "Flat vector illustration in the style of a late-1990s techno record sleeve: only four flat tones, pure white, light grey, dark grey and black, with razor-sharp cut-out shapes and big simplified shadows, no gradients, no outlines, no texture. The person is exactly the person in the reference image: a huge fat scowling man in a black studded bucket hat, a purple tactical vest full of pockets and a bright pink T-shirt. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, leaning forward and roaring with both fists clenched. Drawn only in white, light grey, dark grey and black. Plain solid white background with nothing else in it. No writing, no letters, no logos."
+  }
+ }
+}

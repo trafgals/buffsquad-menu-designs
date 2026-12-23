@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try the Buff Squad menu designs</title>
+<meta name="description" content="The fifteen candidate designs, live in your own window.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Try the Buff Squad menu designs">
+<meta property="og:description" content="The fifteen candidate designs, live in your own window.">
+<meta property="og:image" content="https://trafgals.github.io/buffsquad-menu-designs/img/acid/menu-night.webp">
+<meta property="og:url" content="https://trafgals.github.io/buffsquad-menu-designs/try/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body class="live">
+<div id="room" aria-live="off"></div>
+<div id="tools"><a class="home" href="../" title="All fifteen designs"><span aria-hidden="true">←</span><span class="long"> All designs</span></a>
+<span class="which"><button type="button" id="back" aria-label="The design before">◀</button><label><span class="hide">Design</span><select id="which"><optgroup label="Five design systems from the aesthetics libraries"><option value="acid">11 Acid House</option><option value="uv">12 Blacklight</option><option value="cyber">13 Cybergoth</option><option value="club">14 Superclub</option><option value="tee">15 New Rave</option></optgroup><optgroup label="Five earlier rave designs"><option value="flyer">6 Flyer</option><option value="laser">7 Laser</option><option value="ray">8 Raytrace</option><option value="kandi">9 Kandi</option><option value="label">10 White Label</option></optgroup><optgroup label="The first five main menus"><option value="block">1 The Block</option><option value="toys">2 Toy Aisle</option><option value="altar">3 Altarpiece</option><option value="over">4 Overprint</option><option value="back">5 Back Piece</option></optgroup></select></label><button type="button" id="on" aria-label="The next design">▶</button></span>
+<span class="screens" role="group" aria-label="Which screen"><button type="button" data-s="menu">Main menu</button><button type="button" data-s="genre">Genre select</button></span>
+<span id="say" role="status"></span><a id="more" class="long" href="../">About it</a><button type="button" id="full">Full screen</button></div>
+<script type="application/json" id="data">{"designs": {"acid": {"genre": true, "slug": "acid-house", "name": "Acid House"}, "uv": {"genre": true, "slug": "blacklight", "name": "Blacklight"}, "cyber": {"genre": true, "slug": "cybergoth", "name": "Cybergoth"}, "club": {"genre": true, "slug": "superclub", "name": "Superclub"}, "tee": {"genre": true, "slug": "new-rave", "name": "New Rave"}, "flyer": {"genre": true, "slug": "flyer", "name": "Flyer"}, "laser": {"genre": true, "slug": "laser", "name": "Laser"}, "ray": {"genre": true, "slug": "raytrace", "name": "Raytrace"}, "kandi": {"genre": true, "slug": "kandi", "name": "Kandi"}, "label": {"genre": true, "slug": "white-label", "name": "White Label"}, "block": {"o": 1, "slug": "the-block", "name": "The Block"}, "toys": {"o": 2, "slug": "toy-aisle", "name": "Toy Aisle"}, "altar": {"o": 3, "slug": "altarpiece", "name": "Altarpiece"}, "over": {"o": 4, "genre": true, "slug": "overprint", "name": "Overprint"}, "back": {"o": 5, "slug": "back-piece", "name": "Back Piece"}}, "order": ["acid", "uv", "cyber", "club", "tee", "flyer", "laser", "ray", "kandi", "label", "block", "toys", "altar", "over", "back"], "rows": ["night", "hardcore", "versus", "options"], "genres": ["glitch-psydub", "house", "krushfunk", "world-montagem", "uk-garage", "phonk", "synthwave", "techno", "psytrance", "dubstep", "purplesound", "uk-grime", "tech-house", "jungle", "dnb-gabber"]}</script>
+<script type="module" src="../try/try.js"></script>
+</body>
+</html>

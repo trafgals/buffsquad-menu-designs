@@ -1,0 +1,177 @@
+{
+ "about": "The prompt of every picture in Superclub. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "club_dnb-gabber": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dnb-riot"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: a huge fat scowling man in a black studded bucket hat, a purple tactical vest full of pockets and a bright pink T-shirt. His clothes are remade in shiny liquid silver and white futuristic fabric with see-through scarlet red plastic panels and tubes, and he wears a slim wraparound scarlet red plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, leaning forward and roaring with both fists clenched. Behind him, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_dubstep": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dub-welding"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: a hugely muscular man with black hair and brass welding goggles over his eyes, in an open olive-green sleeveless work jacket. His clothes are remade in shiny liquid silver and white futuristic fabric with see-through bottle green plastic panels and tubes, and he wears a slim wraparound bottle green plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both fists clenched in front of his chest, flexing. Behind him, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_glitch-psydub": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar, and a dark knitted beanie. His clothes are remade in shiny liquid silver and white futuristic fabric with see-through lime green plastic panels and tubes, and he wears a slim wraparound lime green plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge fists raised beside his head. Behind him, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "house-neon-mesh-f"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: a muscular woman with cropped platinum blonde hair and gold aviator sunglasses, in a hot pink sleeveless zip vest. Her clothes are remade in shiny liquid silver and white futuristic fabric with see-through rose pink plastic panels and tubes, and she wears a slim wraparound rose pink plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one arm straight up in the air with an open hand, the other on her hip. Behind her, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_jungle": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: a lean muscular man in a black cap and a bright yellow sleeveless zip top. His clothes are remade in shiny liquid silver and white futuristic fabric with see-through golden yellow plastic panels and tubes, and he wears a slim wraparound golden yellow plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, running on the spot with both fists up, straight at us. Behind him, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_krushfunk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "kf-crush-boss"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: a huge fat strongman with a red leather cap, a thick gold chain, a red mesh vest and a black and red quilted sleeveless jacket with pink studs. His clothes are remade in shiny liquid silver and white futuristic fabric with see-through ruby red plastic panels and tubes, and he wears a slim wraparound ruby red plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, smashing one fist into his open palm in front of his chest. Behind him, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_lime": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from below. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie. But every piece of his clothing is remade in shiny liquid silver and white futuristic fabric with see-through ice blue plastic panels and tubes, and he wears a slim wraparound ice blue plastic visor over his eyes. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge arms spread wide, leaning over us, both hands inside the picture, his hands big and close to the lens. Behind him, only plain bright white. No writing, no letters, no logos."
+  },
+  "club_phonk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ph-cold-hashbrown"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: a man in a black bucket hat, a thick gold chain, and an open black hooded jacket over a purple T-shirt. His clothes are remade in shiny liquid silver and white futuristic fabric with see-through acid yellow-green plastic panels and tubes, and he wears a slim wraparound acid yellow-green plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, holding the front of his jacket open with both hands. Behind him, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_psytrance": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "psy-spiral-f"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: a muscular dark-skinned woman with long brown dreadlocks tied up in a purple headband, in a purple sleeveless top with a hypnotic spiral on it, with bright green bands round her arms. Her clothes are remade in shiny liquid silver and white futuristic fabric with see-through violet plastic panels and tubes, and she wears a slim wraparound violet plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms spread wide and up, palms open. Behind her, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_purplesound": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "purple-gfunk-glide-f"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: an athletic woman with big curly violet hair and white shutter shades, in a shiny purple satin bomber jacket over a white T-shirt. Her clothes are remade in shiny liquid silver and white futuristic fabric with see-through ultraviolet purple plastic panels and tubes, and she wears a slim wraparound ultraviolet purple plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one hand up by her ear, the other pointing up at the sky. Behind her, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_red": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "kf-blown-woofer"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from below. The person is exactly the person in the reference image: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache. But every piece of his clothing is remade in shiny liquid silver and white futuristic fabric with see-through ice blue plastic panels and tubes, and he wears a slim wraparound ice blue plastic visor over his eyes. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, reaching one open hand right up to the lens, the other fist in the air, both hands inside the picture, his hands big and close to the lens. Behind him, only plain bright white. No writing, no letters, no logos."
+  },
+  "club_synthwave": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "synthwave-outrun-f"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: a muscular woman with a hot pink swept-up quiff shaved at the sides and mirrored sunglasses, in a magenta leather biker jacket with the sleeves pushed up, over a black top. Her clothes are remade in shiny liquid silver and white futuristic fabric with see-through hot magenta plastic panels and tubes, and she wears a slim wraparound hot magenta plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one fist raised high, the other hand holding her lapel. Behind her, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_teal": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "techno-303-f"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from below. The person is exactly the person in the reference image: a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades and a teal satin bomber jacket. But every piece of her clothing is remade in shiny liquid silver and white futuristic fabric with see-through bright orange plastic panels and tubes, and she wears a slim wraparound bright orange plastic visor over her eyes. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms thrown up high with open hands, both hands inside the picture, her hands big and close to the lens. Behind her, only plain bright white. No writing, no letters, no logos."
+  },
+  "club_tech-house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "th-mop-bucket-f"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: a muscular woman with a long red ponytail and a brown flat cap, in a burnt-orange vest, with a white towel over one shoulder. Her clothes are remade in shiny liquid silver and white futuristic fabric with see-through tangerine plastic panels and tubes, and she wears a slim wraparound tangerine plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, clapping her hands above her head. Behind her, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_techno": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "techno-303"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: a big heavy man with brown hair and a glowing cyan visor, in a teal satin track jacket with pale turquoise sleeves. His clothes are remade in shiny liquid silver and white futuristic fabric with see-through clear ice blue plastic panels and tubes, and he wears a slim wraparound clear ice blue plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms raised with open hands. Behind him, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_uk-garage": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "garage-cargo-camo"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: a muscular man with ginger hair and a cyan mirrored visor, a thick silver chain, and an open camouflage bomber jacket over a black vest. His clothes are remade in shiny liquid silver and white futuristic fabric with see-through aqua blue plastic panels and tubes, and he wears a slim wraparound aqua blue plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, pointing straight at us with one hand, the other behind his ear. Behind him, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_uk-grime": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ug-estate-eski"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: a bearded man in a black bobble hat, and a navy blue padded sleeveless jacket over a long-sleeved black top. His clothes are remade in shiny liquid silver and white futuristic fabric with see-through navy and ice blue plastic panels and tubes, and he wears a slim wraparound navy and ice blue plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms folded across his chest. Behind him, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_world-montagem": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "wm-saz-runner-f"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from slightly below. The person is exactly the person in the reference image: an athletic woman with long curly black hair and a patterned headscarf, in an embroidered orange suede waistcoat over a cream vest top. Her clothes are remade in shiny liquid silver and white futuristic fabric with see-through amber orange plastic panels and tubes, and she wears a slim wraparound amber orange plastic visor. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both hands behind her head with her elbows out. Behind her, a bright white and ice-blue glossy plastic capsule with big rounded panels and soft round lights. No writing, no letters, no logos."
+  },
+  "club_yellow": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner-f"
+   ],
+   "prompt": "Glossy photograph for the cover of a trance compilation CD in the year 2000: cool ice-blue colour cast, blown-out white highlights, airbrushed shine, shot with a wide fisheye lens from below. The person is exactly the person in the reference image: a lean athletic Black woman with braids, a black cap and a bright yellow sleeveless zip top. But every piece of her clothing is remade in shiny liquid silver and white futuristic fabric with see-through bright orange plastic panels and tubes, and she wears a slim wraparound bright orange plastic visor over her eyes. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one arm pointing straight up, the other hand reaching towards the lens, both hands inside the picture, her hands big and close to the lens. Behind her, only plain bright white. No writing, no letters, no logos."
+  }
+ }
+}

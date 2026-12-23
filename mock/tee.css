@@ -1,0 +1,6 @@
+#stage.tee { background: #fff000; color: var(--t, #0b0224); }
+.tee .tag, .tee .label { display: inline-block; font: 400 1em/1 Anton, Impact, sans-serif; letter-spacing: .04em; padding: .16em .5em .2em; margin-right: .6em; color: var(--on, #0b0224); background: var(--n, #fff000); white-space: nowrap; }
+.tee .label { margin-right: 0; }
+.tee .says { color: #fff; }
+.tee kbd { background: #fff; color: #0b0224; border-radius: 0; }
+.tee .flag { border-radius: 0; color: #0b0224; }

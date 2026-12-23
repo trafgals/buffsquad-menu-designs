@@ -1,0 +1,15 @@
+@font-face { font-family: Anton; src: url(anton-latin-400.woff2) format("woff2"); font-display: block; }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; overflow: hidden; background: #000; }
+#stage { position: fixed; inset: 0; overflow: hidden; color: #fff; font: 700 16px/1.32 "Trebuchet MS", "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+.b { position: absolute; }
+canvas { display: block; }
+.anton { font-family: Anton, Impact, sans-serif; font-weight: 400; line-height: 1; letter-spacing: .01em; white-space: nowrap; }
+.vert { writing-mode: vertical-rl; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.keys { display: flex; align-items: center; gap: 1.7em; letter-spacing: .03em; white-space: nowrap; }
+.keys span { display: inline-flex; align-items: center; gap: .45em; }
+kbd { display: inline-flex; align-items: center; justify-content: center; min-width: 1.55em; height: 1.55em; padding: 0 .42em; border-radius: .78em; background: #fff; color: #111; font: 700 .92em/1 "Trebuchet MS", "Segoe UI", sans-serif; }
+.facts { display: flex; align-items: center; gap: .7em; white-space: nowrap; }
+.mid { text-align: center; }
+.btn { display: flex; align-items: center; justify-content: center; font-family: Anton, Impact, sans-serif; letter-spacing: .04em; line-height: 1; white-space: nowrap; z-index: 14; }
+.flag { display: flex; align-items: center; justify-content: center; gap: .2em; color: #14100c; font-family: Anton, Impact, sans-serif; letter-spacing: .02em; line-height: 1; }

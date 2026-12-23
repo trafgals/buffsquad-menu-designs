@@ -1,0 +1,726 @@
+{
+ "flyer_glitch-psydub.webp": {
+  "cx": 0.5,
+  "top": 0.091,
+  "w": 0.168
+ },
+ "flyer_house.webp": {
+  "cx": 0.535,
+  "top": 0.22,
+  "w": 0.13
+ },
+ "flyer_krushfunk.webp": {
+  "cx": 0.5,
+  "top": 0.035,
+  "w": 0.17
+ },
+ "flyer_world-montagem.webp": {
+  "cx": 0.51,
+  "top": 0.03,
+  "w": 0.19
+ },
+ "flyer_uk-garage.webp": {
+  "cx": 0.505,
+  "top": 0.035,
+  "w": 0.19
+ },
+ "flyer_phonk.webp": {
+  "cx": 0.5,
+  "top": 0.025,
+  "w": 0.185
+ },
+ "flyer_synthwave.webp": {
+  "cx": 0.51,
+  "top": 0.09,
+  "w": 0.16
+ },
+ "flyer_techno.webp": {
+  "cx": 0.5,
+  "top": 0.055,
+  "w": 0.16
+ },
+ "flyer_psytrance.webp": {
+  "cx": 0.5,
+  "top": 0.115,
+  "w": 0.135
+ },
+ "flyer_dubstep.webp": {
+  "cx": 0.505,
+  "top": 0.025,
+  "w": 0.18
+ },
+ "flyer_purplesound.webp": {
+  "cx": 0.49,
+  "top": 0.03,
+  "w": 0.17
+ },
+ "flyer_uk-grime.webp": {
+  "cx": 0.5,
+  "top": 0.035,
+  "w": 0.18
+ },
+ "flyer_tech-house.webp": {
+  "cx": 0.5,
+  "top": 0.21,
+  "w": 0.155
+ },
+ "flyer_jungle.webp": {
+  "cx": 0.5,
+  "top": 0.03,
+  "w": 0.145
+ },
+ "flyer_dnb-gabber.webp": {
+  "cx": 0.5,
+  "top": 0.035,
+  "w": 0.19
+ },
+ "laser_glitch-psydub.webp": {
+  "cx": 0.505,
+  "top": 0.11,
+  "w": 0.15
+ },
+ "laser_house.webp": {
+  "cx": 0.52,
+  "top": 0.24,
+  "w": 0.13
+ },
+ "laser_krushfunk.webp": {
+  "cx": 0.505,
+  "top": 0.015,
+  "w": 0.165
+ },
+ "laser_world-montagem.webp": {
+  "cx": 0.51,
+  "top": 0.03,
+  "w": 0.17
+ },
+ "laser_uk-garage.webp": {
+  "cx": 0.5,
+  "top": 0.055,
+  "w": 0.165
+ },
+ "laser_phonk.webp": {
+  "cx": 0.505,
+  "top": 0.03,
+  "w": 0.155
+ },
+ "laser_synthwave.webp": {
+  "cx": 0.505,
+  "top": 0.075,
+  "w": 0.155
+ },
+ "laser_techno.webp": {
+  "cx": 0.5,
+  "top": 0.08,
+  "w": 0.16
+ },
+ "laser_psytrance.webp": {
+  "cx": 0.5,
+  "top": 0.15,
+  "w": 0.12
+ },
+ "laser_dubstep.webp": {
+  "cx": 0.505,
+  "top": 0.045,
+  "w": 0.16
+ },
+ "laser_purplesound.webp": {
+  "cx": 0.485,
+  "top": 0.155,
+  "w": 0.14
+ },
+ "laser_uk-grime.webp": {
+  "cx": 0.505,
+  "top": 0.025,
+  "w": 0.155
+ },
+ "laser_tech-house.webp": {
+  "cx": 0.505,
+  "top": 0.2,
+  "w": 0.135
+ },
+ "laser_jungle.webp": {
+  "cx": 0.5,
+  "top": 0.035,
+  "w": 0.14
+ },
+ "laser_dnb-gabber.webp": {
+  "cx": 0.505,
+  "top": 0.025,
+  "w": 0.16
+ },
+ "ray_glitch-psydub.webp": {
+  "cx": 0.505,
+  "top": 0.035,
+  "w": 0.16
+ },
+ "ray_house.webp": {
+  "cx": 0.535,
+  "top": 0.165,
+  "w": 0.15
+ },
+ "ray_krushfunk.webp": {
+  "cx": 0.505,
+  "top": 0.025,
+  "w": 0.165
+ },
+ "ray_world-montagem.webp": {
+  "cx": 0.51,
+  "top": 0.035,
+  "w": 0.185
+ },
+ "ray_uk-garage.webp": {
+  "cx": 0.52,
+  "top": 0.035,
+  "w": 0.18
+ },
+ "ray_phonk.webp": {
+  "cx": 0.505,
+  "top": 0.015,
+  "w": 0.17
+ },
+ "ray_synthwave.webp": {
+  "cx": 0.515,
+  "top": 0.04,
+  "w": 0.16
+ },
+ "ray_techno.webp": {
+  "cx": 0.5,
+  "top": 0.02,
+  "w": 0.14
+ },
+ "ray_psytrance.webp": {
+  "cx": 0.5,
+  "top": 0.03,
+  "w": 0.13
+ },
+ "ray_dubstep.webp": {
+  "cx": 0.505,
+  "top": 0.025,
+  "w": 0.175
+ },
+ "ray_purplesound.webp": {
+  "cx": 0.49,
+  "top": 0.04,
+  "w": 0.165
+ },
+ "ray_uk-grime.webp": {
+  "cx": 0.505,
+  "top": 0.03,
+  "w": 0.165
+ },
+ "ray_tech-house.webp": {
+  "cx": 0.51,
+  "top": 0.21,
+  "w": 0.14
+ },
+ "ray_jungle.webp": {
+  "cx": 0.5,
+  "top": 0.02,
+  "w": 0.14
+ },
+ "ray_dnb-gabber.webp": {
+  "cx": 0.505,
+  "top": 0.015,
+  "w": 0.165
+ },
+ "kandi_glitch-psydub.webp": {
+  "cx": 0.505,
+  "top": 0.11,
+  "w": 0.2
+ },
+ "kandi_house.webp": {
+  "cx": 0.545,
+  "top": 0.24,
+  "w": 0.15
+ },
+ "kandi_krushfunk.webp": {
+  "cx": 0.505,
+  "top": 0.04,
+  "w": 0.19
+ },
+ "kandi_world-montagem.webp": {
+  "cx": 0.51,
+  "top": 0.035,
+  "w": 0.185
+ },
+ "kandi_uk-garage.webp": {
+  "cx": 0.5,
+  "top": 0.025,
+  "w": 0.2
+ },
+ "kandi_phonk.webp": {
+  "cx": 0.505,
+  "top": 0.03,
+  "w": 0.18
+ },
+ "kandi_synthwave.webp": {
+  "cx": 0.505,
+  "top": 0.1,
+  "w": 0.165
+ },
+ "kandi_techno.webp": {
+  "cx": 0.495,
+  "top": 0.075,
+  "w": 0.18
+ },
+ "kandi_psytrance.webp": {
+  "cx": 0.51,
+  "top": 0.18,
+  "w": 0.14
+ },
+ "kandi_dubstep.webp": {
+  "cx": 0.505,
+  "top": 0.04,
+  "w": 0.185
+ },
+ "kandi_purplesound.webp": {
+  "cx": 0.47,
+  "top": 0.11,
+  "w": 0.175
+ },
+ "kandi_uk-grime.webp": {
+  "cx": 0.5,
+  "top": 0.045,
+  "w": 0.185
+ },
+ "kandi_tech-house.webp": {
+  "cx": 0.52,
+  "top": 0.19,
+  "w": 0.155
+ },
+ "kandi_jungle.webp": {
+  "cx": 0.5,
+  "top": 0.015,
+  "w": 0.19
+ },
+ "kandi_dnb-gabber.webp": {
+  "cx": 0.505,
+  "top": 0.005,
+  "w": 0.21
+ },
+ "label_glitch-psydub.webp": {
+  "cx": 0.505,
+  "top": 0.035,
+  "w": 0.135
+ },
+ "label_house.webp": {
+  "cx": 0.542,
+  "top": 0.216,
+  "w": 0.15
+ },
+ "label_krushfunk.webp": {
+  "cx": 0.509,
+  "top": 0.011,
+  "w": 0.14
+ },
+ "label_world-montagem.webp": {
+  "cx": 0.52,
+  "top": 0.005,
+  "w": 0.185
+ },
+ "label_uk-garage.webp": {
+  "cx": 0.515,
+  "top": 0.026,
+  "w": 0.19
+ },
+ "label_phonk.webp": {
+  "cx": 0.52,
+  "top": 0.015,
+  "w": 0.165
+ },
+ "label_synthwave.webp": {
+  "cx": 0.515,
+  "top": 0.043,
+  "w": 0.165
+ },
+ "label_techno.webp": {
+  "cx": 0.503,
+  "top": 0.015,
+  "w": 0.168
+ },
+ "label_psytrance.webp": {
+  "cx": 0.512,
+  "top": 0.02,
+  "w": 0.11
+ },
+ "label_dubstep.webp": {
+  "cx": 0.503,
+  "top": 0.02,
+  "w": 0.185
+ },
+ "label_purplesound.webp": {
+  "cx": 0.482,
+  "top": 0.035,
+  "w": 0.185
+ },
+ "label_uk-grime.webp": {
+  "cx": 0.51,
+  "top": 0.015,
+  "w": 0.175
+ },
+ "label_tech-house.webp": {
+  "cx": 0.515,
+  "top": 0.185,
+  "w": 0.15
+ },
+ "label_jungle.webp": {
+  "cx": 0.505,
+  "top": 0.016,
+  "w": 0.108
+ },
+ "label_dnb-gabber.webp": {
+  "cx": 0.505,
+  "top": 0.016,
+  "w": 0.14
+ },
+ "acid_synthwave.webp": {
+  "cx": 0.5271,
+  "cy": 0.2904,
+  "top": 0.0117,
+  "w": 0.2645
+ },
+ "acid_glitch-psydub.webp": {
+  "cx": 0.4944,
+  "cy": 0.2426,
+  "top": 0.0137,
+  "w": 0.2707
+ },
+ "acid_house.webp": {
+  "cx": 0.5281,
+  "cy": 0.3319,
+  "top": 0.1689,
+  "w": 0.319
+ },
+ "acid_krushfunk.webp": {
+  "cx": 0.5065,
+  "cy": 0.2335,
+  "top": 0.0156,
+  "w": 0.2818
+ },
+ "acid_world-montagem.webp": {
+  "cx": 0.5079,
+  "cy": 0.2149,
+  "top": 0.0146,
+  "w": 0.2664
+ },
+ "acid_uk-garage.webp": {
+  "cx": 0.5058,
+  "cy": 0.2129,
+  "top": 0.0068,
+  "w": 0.3178
+ },
+ "acid_phonk.webp": {
+  "cx": 0.4988,
+  "cy": 0.1895,
+  "top": 0.0,
+  "w": 0.2233
+ },
+ "acid_techno.webp": {
+  "cx": 0.5015,
+  "cy": 0.2092,
+  "top": 0.0146,
+  "w": 0.3103
+ },
+ "acid_psytrance.webp": {
+  "cx": 0.5066,
+  "cy": 0.266,
+  "top": 0.0332,
+  "w": 0.2214
+ },
+ "acid_dubstep.webp": {
+  "cx": 0.5068,
+  "cy": 0.264,
+  "top": 0.0,
+  "w": 0.3724
+ },
+ "acid_purplesound.webp": {
+  "cx": 0.4674,
+  "cy": 0.2814,
+  "top": 0.083,
+  "w": 0.2365
+ },
+ "acid_uk-grime.webp": {
+  "cx": 0.508,
+  "cy": 0.2839,
+  "top": 0.0312,
+  "w": 0.1964
+ },
+ "acid_tech-house.webp": {
+  "cx": 0.513,
+  "cy": 0.3101,
+  "top": 0.0,
+  "w": 0.2453
+ },
+ "acid_jungle.webp": {
+  "cx": 0.4993,
+  "cy": 0.1756,
+  "top": 0.0,
+  "w": 0.232
+ },
+ "acid_dnb-gabber.webp": {
+  "cx": 0.4977,
+  "cy": 0.1746,
+  "top": 0.0,
+  "w": 0.2305
+ },
+ "uv_synthwave.webp": {
+  "cx": 0.5,
+  "top": 0.06,
+  "w": 0.16
+ },
+ "uv_psytrance.webp": {
+  "cx": 0.5,
+  "top": 0.12,
+  "w": 0.13
+ },
+ "uv_glitch-psydub.webp": {
+  "cx": 0.511,
+  "top": 0.033,
+  "w": 0.183
+ },
+ "uv_house.webp": {
+  "cx": 0.539,
+  "top": 0.224,
+  "w": 0.159
+ },
+ "uv_krushfunk.webp": {
+  "cx": 0.507,
+  "top": 0.022,
+  "w": 0.165
+ },
+ "uv_world-montagem.webp": {
+  "cx": 0.505,
+  "top": 0.013,
+  "w": 0.19
+ },
+ "uv_uk-garage.webp": {
+  "cx": 0.511,
+  "top": 0.035,
+  "w": 0.18
+ },
+ "uv_phonk.webp": {
+  "cx": 0.502,
+  "top": 0.017,
+  "w": 0.19
+ },
+ "uv_techno.webp": {
+  "cx": 0.502,
+  "top": 0.072,
+  "w": 0.17
+ },
+ "uv_dubstep.webp": {
+  "cx": 0.511,
+  "top": 0.026,
+  "w": 0.18
+ },
+ "uv_purplesound.webp": {
+  "cx": 0.493,
+  "top": 0.096,
+  "w": 0.2
+ },
+ "uv_uk-grime.webp": {
+  "cx": 0.507,
+  "top": 0.022,
+  "w": 0.19
+ },
+ "uv_tech-house.webp": {
+  "cx": 0.522,
+  "top": 0.159,
+  "w": 0.185
+ },
+ "uv_jungle.webp": {
+  "cx": 0.504,
+  "top": 0.022,
+  "w": 0.16
+ },
+ "uv_dnb-gabber.webp": {
+  "cx": 0.5,
+  "top": 0.011,
+  "w": 0.2
+ },
+ "acid_red.webp": {
+  "cx": 0.5034,
+  "cy": 0.4158,
+  "top": 0.02,
+  "w": 0.4081
+ },
+ "cyber_glitch-psydub.webp": {
+  "cx": 0.51,
+  "top": 0.035,
+  "w": 0.18
+ },
+ "cyber_house.webp": {
+  "cx": 0.525,
+  "top": 0.19,
+  "w": 0.135
+ },
+ "cyber_krushfunk.webp": {
+  "cx": 0.505,
+  "top": 0.03,
+  "w": 0.17
+ },
+ "cyber_world-montagem.webp": {
+  "cx": 0.51,
+  "top": 0.02,
+  "w": 0.17
+ },
+ "cyber_uk-garage.webp": {
+  "cx": 0.503,
+  "top": 0.035,
+  "w": 0.15
+ },
+ "cyber_phonk.webp": {
+  "cx": 0.506,
+  "top": 0.015,
+  "w": 0.17
+ },
+ "cyber_psytrance.webp": {
+  "cx": 0.506,
+  "top": 0.06,
+  "w": 0.16
+ },
+ "cyber_dubstep.webp": {
+  "cx": 0.52,
+  "top": 0.04,
+  "w": 0.17
+ },
+ "cyber_purplesound.webp": {
+  "cx": 0.49,
+  "top": 0.085,
+  "w": 0.2
+ },
+ "cyber_synthwave.webp": {
+  "cx": 0.5,
+  "top": 0.045,
+  "w": 0.17
+ },
+ "cyber_techno.webp": {
+  "cx": 0.5,
+  "top": 0.06,
+  "w": 0.15
+ },
+ "club_dnb-gabber.webp": {
+  "cx": 0.505,
+  "top": 0.013,
+  "w": 0.17
+ },
+ "club_house.webp": {
+  "cx": 0.54,
+  "top": 0.19,
+  "w": 0.15
+ },
+ "club_world-montagem.webp": {
+  "cx": 0.5,
+  "top": 0.03,
+  "w": 0.18
+ },
+ "club_phonk.webp": {
+  "cx": 0.52,
+  "top": 0.025,
+  "w": 0.18
+ },
+ "club_techno.webp": {
+  "cx": 0.5,
+  "top": 0.068,
+  "w": 0.16
+ },
+ "club_dubstep.webp": {
+  "cx": 0.505,
+  "top": 0.016,
+  "w": 0.155
+ },
+ "club_uk-grime.webp": {
+  "cx": 0.51,
+  "top": 0.012,
+  "w": 0.18
+ },
+ "club_jungle.webp": {
+  "cx": 0.5,
+  "top": 0.01,
+  "w": 0.155
+ },
+ "cyber_uk-grime.webp": {
+  "cx": 0.5,
+  "top": 0.03,
+  "w": 0.2
+ },
+ "cyber_tech-house.webp": {
+  "cx": 0.5,
+  "top": 0.15,
+  "w": 0.185
+ },
+ "cyber_jungle.webp": {
+  "cx": 0.503,
+  "top": 0.025,
+  "w": 0.17
+ },
+ "cyber_dnb-gabber.webp": {
+  "cx": 0.5,
+  "top": 0.01,
+  "w": 0.19
+ },
+ "club_glitch-psydub.webp": {
+  "cx": 0.5,
+  "top": 0.04,
+  "w": 0.17
+ },
+ "club_krushfunk.webp": {
+  "cx": 0.5,
+  "top": 0.013,
+  "w": 0.155
+ },
+ "club_uk-garage.webp": {
+  "cx": 0.5,
+  "top": 0.045,
+  "w": 0.17
+ },
+ "club_synthwave.webp": {
+  "cx": 0.525,
+  "top": 0.03,
+  "w": 0.17
+ },
+ "club_psytrance.webp": {
+  "cx": 0.5,
+  "top": 0.03,
+  "w": 0.17
+ },
+ "club_purplesound.webp": {
+  "cx": 0.485,
+  "top": 0.1,
+  "w": 0.17
+ },
+ "club_tech-house.webp": {
+  "cx": 0.506,
+  "top": 0.165,
+  "w": 0.17
+ },
+ "acid_teal.webp": {
+  "cx": 0.4933,
+  "cy": 0.4196,
+  "top": 0.0616,
+  "w": 0.3265
+ },
+ "acid_lime.webp": {
+  "cx": 0.5084,
+  "cy": 0.3705,
+  "top": 0.0104,
+  "w": 0.4189
+ },
+ "acid_yellow.webp": {
+  "cx": 0.5053,
+  "cy": 0.3424,
+  "top": 0.0,
+  "w": 0.4298
+ },
+ "uv_lime.webp": {
+  "cx": 0.504,
+  "top": 0.09,
+  "w": 0.2
+ },
+ "uv_yellow.webp": {
+  "cx": 0.505,
+  "top": 0.095,
+  "w": 0.19
+ }
+}

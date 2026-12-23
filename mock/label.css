@@ -1,0 +1,11 @@
+#stage.label { background: #f4f5f6; color: #0b0c0f; font-family: Bahnschrift, "DIN Alternate", "Roboto Condensed", "Arial Narrow", sans-serif; font-weight: 600; font-stretch: 87.5%; }
+.label .anton, .label .btn, .label .flag { font-family: Bahnschrift, "DIN Alternate", "Roboto Condensed", "Arial Narrow", sans-serif; font-weight: 700; font-stretch: 75%; }
+.label b.label { display: inline-block; font: 700 .96em/1 Bahnschrift, "DIN Alternate", "Roboto Condensed", "Arial Narrow", sans-serif; font-stretch: 75%; letter-spacing: .05em; padding: .2em .5em .18em; margin-right: .55em; color: #0b0c0f; background: #ff4b00; white-space: nowrap; clip-path: polygon(.35em 0, 100% 0, 100% calc(100% - .35em), calc(100% - .35em) 100%, 0 100%, 0 .35em); }
+.label kbd { background: #0b0c0f; color: #fff; border-radius: 0; font-family: Bahnschrift, "DIN Alternate", "Roboto Condensed", "Arial Narrow", sans-serif; clip-path: polygon(.35em 0, 100% 0, 100% calc(100% - .35em), calc(100% - .35em) 100%, 0 100%, 0 .35em); }
+.label .grey > div { filter: grayscale(1) contrast(1.12); }
+.label .dots { display: flex; align-items: center; justify-content: center; }
+.label .btn { color: #0b0c0f; }
+.label .flag { box-shadow: 0 0 0 calc(2px) #0b0c0f; }
+.label .keys { color: #0b0c0f; }
+.label .rim > div { filter: drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 -1.5px 0 #fff); }
+.label .grey.rim > div { filter: grayscale(1) contrast(1.12) drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 -1.5px 0 #fff); }

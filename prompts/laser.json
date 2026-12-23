@@ -1,0 +1,165 @@
+{
+ "about": "The prompt of every picture in Laser. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "laser_main": {
+   "size": [2048, 1152],
+   "seed": 2,
+   "steps": 20,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "prompt": "Black and white photograph inside a huge derelict brick warehouse at an illegal rave in 1994, the air thick with white smoke. Along the bottom edge, the pitch-black silhouettes of a packed dancing crowd seen from behind, hands and fists in the air. Beyond them, in the lower half of the picture, four huge figures dance side by side on a low stage in front of tall walls of black loudspeakers. They are dancing hard, each caught in a different pose: the first punches the air with one fist, the second throws both arms up with open hands, the third raises both huge fists above his head, the fourth jumps with one arm straight up. They are lit only from behind by hard white light, so they are nearly black silhouettes with a thin brilliant rim of light round their hair, shoulders, arms and hands. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades and a teal satin bomber jacket; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap and a bright yellow sleeveless zip top. The whole upper half of the picture is empty dark smoky air under black steel roof beams. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_up": {
+   "size": [896, 1600],
+   "seed": 2,
+   "steps": 20,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "prompt": "Black and white photograph inside a huge derelict brick warehouse at an illegal rave in 1994, the air thick with white smoke. Across the bottom quarter, the pitch-black silhouettes of a packed dancing crowd seen from behind, hands and fists in the air. Just above them, in the middle of the picture, four figures dance side by side on a low stage in front of tall walls of black loudspeakers, filling the whole width of the picture. They are dancing hard, each caught in a different pose: the first punches the air with one fist, the second throws both arms up with open hands, the third raises both huge fists above his head, the fourth jumps with one arm straight up. They are lit only from behind by hard white light, so they are nearly black silhouettes with a thin brilliant rim of light round their hair, shoulders, arms and hands. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades and a teal satin bomber jacket; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap and a bright yellow sleeveless zip top. The whole upper half of the picture is empty dark smoky air under black steel roof beams. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_glitch-psydub": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge fists raised beside his head. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar, and a dark knitted beanie. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "house-neon-mesh"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, one arm straight up in the air with an open hand, the other on his hip. The person is exactly the person in the reference image: a muscular man with short brown hair and gold aviator sunglasses, in a hot pink mesh sleeveless zip vest over a white T-shirt. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_krushfunk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "kf-crush-boss"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, smashing one fist into his open palm in front of his chest. The person is exactly the person in the reference image: a huge fat strongman with a red leather cap, a thick gold chain, a red mesh vest and a black and red quilted sleeveless jacket with pink studs. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_world-montagem": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "wm-saz-runner"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms crossed over his chest. The person is exactly the person in the reference image: a lean muscular man with a patterned headscarf tied behind his head, in an embroidered orange suede waistcoat over a cream vest. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_uk-garage": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "garage-cargo-camo"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, pointing straight at us with one hand, the other behind his ear. The person is exactly the person in the reference image: a muscular man with ginger hair and a cyan mirrored visor, a thick silver chain, and an open camouflage bomber jacket over a black vest. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_phonk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ph-cold-hashbrown"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, holding the front of his jacket open with both hands. The person is exactly the person in the reference image: a man in a black bucket hat, a thick gold chain, and an open black hooded jacket over a purple T-shirt. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_synthwave": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 20,
+   "refs": [
+    "synthwave-outrun"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, one fist raised high, the other hand holding his lapel. The person is exactly the person in the reference image: a muscular man with black swept-back hair and mirrored sunglasses, in a magenta leather biker jacket with the sleeves pushed up, over a black T-shirt. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_techno": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "techno-303"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms raised with open hands. The person is exactly the person in the reference image: a big heavy man with brown hair and a glowing cyan visor, in a teal satin track jacket with pale turquoise sleeves. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_psytrance": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "psy-spiral"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms spread wide and up like a mystic, palms open. The person is exactly the person in the reference image: a muscular man with black hair, a purple headband, and a purple sleeveless top with a hypnotic spiral on it, with bright green bands round his arms. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_dubstep": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dub-welding"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, both fists clenched in front of his chest, flexing. The person is exactly the person in the reference image: a hugely muscular man with black hair and brass welding goggles over his eyes, in an open olive-green sleeveless work jacket. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_purplesound": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "purple-gfunk-glide"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, one hand up by his ear, the other pointing up at the sky. The person is exactly the person in the reference image: an athletic man with quiffed brown hair and white shutter shades, in a shiny purple satin bomber jacket over a white T-shirt. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_uk-grime": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ug-estate-eski"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms folded across his chest. The person is exactly the person in the reference image: a bearded man in a black bobble hat, and a navy blue padded sleeveless jacket over a long-sleeved black top. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_tech-house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "th-mop-bucket"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, clapping his hands above his head. The person is exactly the person in the reference image: a muscular man in a brown flat cap and a burnt-orange vest, with a white towel over one shoulder. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_jungle": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, running on the spot with both fists up, straight at us. The person is exactly the person in the reference image: a lean muscular man in a black cap and a bright yellow sleeveless zip top. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  },
+  "laser_dnb-gabber": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dnb-riot"
+   ],
+   "prompt": "Black and white photograph of one person at a warehouse rave in 1994, standing in thick white smoke, seen from head to hips, straight on, exactly in the middle of the picture, facing us, leaning forward and roaring with both fists clenched. The person is exactly the person in the reference image: a huge fat scowling man in a black studded bucket hat, a purple tactical vest full of pockets and a bright pink T-shirt. He is lit only from behind and from both sides by hard white light, so his front is almost black, with a brilliant thin rim of light along his head, shoulders, arms and sides, just enough light to make out his face and clothes, and rays of light streaming past him through the smoke towards us. High contrast, deep blacks, film grain, no colour at all. No writing, no letters."
+  }
+ }
+}

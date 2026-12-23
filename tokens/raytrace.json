@@ -1,0 +1,347 @@
+{
+ "$description": "Raytrace: The computer graphics on rave videos: mirrors, a chequered floor and a sunset.",
+ "colour": {
+  "night-blue": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.0784,
+     0.0549,
+     0.3294
+    ],
+    "hex": "#140e54"
+   },
+   "$description": "The bar along the bottom"
+  },
+  "violet": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.149,
+     0.1255,
+     0.549
+    ],
+    "hex": "#26208c"
+   },
+   "$description": "Podiums and cards"
+  },
+  "ink": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.0706,
+     0.0392,
+     0.2275
+    ],
+    "hex": "#120a3a"
+   },
+   "$description": "Letters on gold"
+  },
+  "gold": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     1.0,
+     0.8118,
+     0.2902
+    ],
+    "hex": "#ffcf4a"
+   },
+   "$description": "Whatever is lit"
+  },
+  "silver-blue": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.7843,
+     0.8235,
+     1.0
+    ],
+    "hex": "#c8d2ff"
+   },
+   "$description": "Whatever isn't lit"
+  },
+  "white": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "hex": "#ffffff"
+   },
+   "$description": "Sentences"
+  }
+ },
+ "genre": {
+  "$description": "One chrome for each genre.",
+  "glitch-psydub": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.1686,
+      1.0,
+      0.5333
+     ],
+     "hex": "#2bff88"
+    }
+   }
+  },
+  "house": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.4314,
+      0.7804
+     ],
+     "hex": "#ff6ec7"
+    }
+   }
+  },
+  "krushfunk": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.302,
+      0.4275
+     ],
+     "hex": "#ff4d6d"
+    }
+   }
+  },
+  "world-montagem": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.6196,
+      0.0
+     ],
+     "hex": "#ff9e00"
+    }
+   }
+  },
+  "uk-garage": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.302,
+      0.9333,
+      0.9176
+     ],
+     "hex": "#4deeea"
+    }
+   }
+  },
+  "phonk": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.7765,
+      1.0,
+      0.2392
+     ],
+     "hex": "#c6ff3d"
+    }
+   }
+  },
+  "synthwave": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.1647,
+      0.5216
+     ],
+     "hex": "#ff2a85"
+    }
+   }
+  },
+  "techno": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.0,
+      0.9412,
+      1.0
+     ],
+     "hex": "#00f0ff"
+    }
+   }
+  },
+  "psytrance": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.7255,
+      0.4039,
+      1.0
+     ],
+     "hex": "#b967ff"
+    }
+   }
+  },
+  "dubstep": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.4549,
+      0.9333,
+      0.0824
+     ],
+     "hex": "#74ee15"
+    }
+   }
+  },
+  "purplesound": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.851,
+      0.2745,
+      0.9373
+     ],
+     "hex": "#d946ef"
+    }
+   }
+  },
+  "uk-grime": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.5608,
+      0.8275,
+      1.0
+     ],
+     "hex": "#8fd3ff"
+    }
+   }
+  },
+  "tech-house": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.5412,
+      0.2392
+     ],
+     "hex": "#ff8a3d"
+    }
+   }
+  },
+  "jungle": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.9059,
+      0.0
+     ],
+     "hex": "#ffe700"
+    }
+   }
+  },
+  "dnb-gabber": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.2196,
+      0.2196
+     ],
+     "hex": "#ff3838"
+    }
+   }
+  }
+ },
+ "player": {
+  "$description": "The game's own colours for its four players.",
+  "p1": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     1.0,
+     0.2314,
+     0.2314
+    ],
+    "hex": "#ff3b3b"
+   }
+  },
+  "p2": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.2314,
+     0.5451,
+     1.0
+    ],
+    "hex": "#3b8bff"
+   }
+  },
+  "p3": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.298,
+     1.0,
+     0.4157
+    ],
+    "hex": "#4cff6a"
+   }
+  },
+  "p4": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     1.0,
+     0.8235,
+     0.2314
+    ],
+    "hex": "#ffd23b"
+   }
+  }
+ }
+}

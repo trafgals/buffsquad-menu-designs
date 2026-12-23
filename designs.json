@@ -1,0 +1,498 @@
+{
+  "groups": [
+    {
+      "id": "new",
+      "title": "Five design systems from the aesthetics libraries",
+      "text": "Each starts from an entry in the Aesthetics Wiki, and one also from the Consumer Aesthetics Research Institute (CARI). The libraries were used for ideas only. Every picture here was made for these designs.",
+      "designs": ["acid", "uv", "cyber", "club", "tee"]
+    },
+    {
+      "id": "rave",
+      "title": "Five earlier rave designs",
+      "text": "Drawn just before the five above. Each page names the library entry it is closest to.",
+      "designs": ["flyer", "laser", "ray", "kandi", "label"]
+    },
+    {
+      "id": "first",
+      "title": "The first five main menus",
+      "text": "These came first, and none of them is rave. Only Overprint has a genre select.",
+      "designs": ["block", "toys", "altar", "over", "back"]
+    }
+  ],
+  "layouts": {
+    "title": "The genre select's layout",
+    "text": "Five layouts were drawn before any of this. Pull-Out was chosen, and every genre select above uses it: the tapes stand in a line from the slowest to the fastest, and the open one is pulled out.",
+    "list": [
+      { "id": "layout-rack", "name": "Rack" },
+      { "id": "layout-pull-out", "name": "Pull-Out", "note": "chosen" },
+      { "id": "layout-ramp", "name": "Ramp" },
+      { "id": "layout-deck", "name": "Deck" },
+      { "id": "layout-crate", "name": "Crate" }
+    ]
+  },
+  "genres": [
+    ["glitch-psydub", "Glitch-Psydub", 114], ["house", "House", 120], ["krushfunk", "Krushfunk", 130], ["world-montagem", "World Montagem", 130], ["uk-garage", "UK Garage", 130],
+    ["phonk", "Phonk", 130], ["synthwave", "Synthwave", 132], ["techno", "Techno", 136], ["psytrance", "Psytrance", 138], ["dubstep", "Dubstep", 140],
+    ["purplesound", "Purple Sound", 140], ["uk-grime", "UK Grime", 140], ["tech-house", "Tech House", 145], ["jungle", "Jungle", 160], ["dnb-gabber", "DnB / Gabber", 168]
+  ],
+  "rows": [["night", "Start the Night"], ["hardcore", "Hardcore"], ["versus", "Versus"], ["options", "Options"]],
+  "steps": "Chill below 125 BPM, Groove from 125, Driving from 135, Hard from 140, Intense from 150, Hyper from 165",
+  "players": ["#ff3b3b", "#3b8bff", "#4cff6a", "#ffd23b"],
+  "designs": [
+    {
+      "id": "acid", "n": 11, "slug": "acid-house", "name": "Acid House", "years": "1988–1991",
+      "line": "A giant yellow face in a bucket hat. Whatever is lit is written in its grin.",
+      "idea": "Acid house flyers of 1988: a yellow face, two loud inks and a photocopier. The face wears a black bucket hat with BUFF SQUAD on it, and the lit mode is written in white across its black grin. Rings in two inks spread out from it. The squad are black-and-white photocopies with yellow balls for heads, and the other modes are round badges.",
+      "relation": "from",
+      "from": [
+        { "name": "Acid House", "where": "Aesthetics Wiki", "url": "https://aesthetics.fandom.com/wiki/Acid_House" },
+        { "name": "Rave", "where": "Aesthetics Wiki", "url": "https://aesthetics.fandom.com/wiki/Rave" }
+      ],
+      "takes": [
+        "The yellow face, redrawn with eyes, a grin and a hat of its own, because the well-known one is a trademark.",
+        "Bucket hats, shades and baggy clothes.",
+        "Simple flyers run off on a photocopier, and the wobbling 1960s-style rings that came after them."
+      ],
+      "rule": "The lit thing is always the grin, and its two inks colour the rings.",
+      "states": {
+        "lit": "White letters bent to fill a black grin.",
+        "rest": "On the menu, black letters on a round badge in one flat ink. On the genre select, a strip of day-glo paper with a photocopied fighter on it.",
+        "player": "The tape stands taller, its edge takes the player's colour, and a flag with their number sits on top.",
+        "voted": "A tick on the flag, and one of the three faces at the top right starts to smile."
+      },
+      "colours": [
+        ["Yellow", "#ffe600", "The face, BUFF SQUAD and the small headings"],
+        ["Black", "#0a0a0a", "The grin, the hat, every outline, and the strip behind the description"],
+        ["White", "#ffffff", "The lit word, and the cut edge round the photocopies"],
+        ["Pink", "#ff3d9a", "Ink"], ["Orange", "#ff8a1f", "Ink"], ["Green", "#4df26b", "Ink"], ["Blue", "#23d3f0", "Ink"]
+      ],
+      "pairs": [["The lit word", "#ffffff", "#0a0a0a"], ["BUFF SQUAD", "#ffe600", "#0a0a0a"], ["A badge or a tape, on its darkest ink", "#0a0a0a", "#ff3d9a"]],
+      "rows": { "night": ["#ff3d9a", "#ff8a1f"], "hardcore": ["#ff8a1f", "#0a0a0a"], "versus": ["#4df26b", "#ff3d9a"], "options": ["#23d3f0", "#4df26b"] },
+      "rowsHow": "Two inks for each mode's rings.",
+      "genresHow": "Four papers take turns along the line. Each genre also has a black pattern of its own, such as stripes for Synthwave, a spiral for Psytrance and rays for House, so neighbours differ in more than colour.",
+      "genres": {"glitch-psydub": ["#4df26b"], "house": ["#ff3d9a"], "krushfunk": ["#23d3f0"], "world-montagem": ["#ff8a1f"], "uk-garage": ["#4df26b"], "phonk": ["#ff3d9a"], "synthwave": ["#23d3f0"], "techno": ["#ff8a1f"], "psytrance": ["#4df26b"], "dubstep": ["#ff3d9a"], "purplesound": ["#23d3f0"], "uk-grime": ["#ff8a1f"], "tech-house": ["#4df26b"], "jungle": ["#ff3d9a"], "dnb-gabber": ["#23d3f0"]},
+      "hard": "The mouth on the tape's face, in six steps: a small smile, a wide one, a grin, teeth, gritted teeth, a roar.",
+      "type": [["Anton, bent to shape", "Every name and heading", "SIL Open Font License"], ["Trebuchet MS", "Sentences", "a system font the game's menus already use"]],
+      "surfaces": "Flat ink with one black outline. Halftone dots shade the yellow. No glow and no soft shadows.",
+      "motion": {
+        "beat": "The rings move out by one band.",
+        "change": "The grin closes and opens on the new word, and the new inks spread out through the rings.",
+        "pick": "The grin opens until its black fills the screen.",
+        "still": "The rings stand still and the word simply changes."
+      },
+      "fighters": "One black-and-white photo for each, cut out with a white edge, with a blank yellow ball for a head. The face is drawn on the ball in code, so its mouth can change.",
+      "avoid": ["The trademarked smiley.", "A third ink in the rings.", "Rings that swap ink and black on the beat, which would flash the whole screen."],
+      "cost": "The face, rings, badges and lettering are drawn in code. A new genre needs one photo and one black pattern.",
+      "needs": "a photo and a pattern", "mb": 4.0,
+      "good": "It reads at once, from across the room, and a new genre is cheap to add.",
+      "catch": "The yellow heads hide who each fighter is, apart from their hair, hat and glasses."
+    },
+    {
+      "id": "uv", "n": 12, "slug": "blacklight", "name": "Blacklight", "years": "1994–1998",
+      "line": "String art and body paint under ultraviolet light. Every thread pulls on whatever is lit.",
+      "idea": "The way psytrance parties are decorated: a dark tent, UV lamps and hundreds of fluorescent threads. The lit mode is painted on stretched cloth that the threads hold up by its corners, and each of the other modes hangs on one slack thread. The squad wear body paint that glows.",
+      "relation": "from",
+      "from": [
+        { "name": "Psychedelia", "where": "Aesthetics Wiki", "url": "https://aesthetics.fandom.com/wiki/Psychedelia" },
+        { "name": "Goa trance", "where": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Goa_trance" },
+        { "name": "How Goa's beach parties influenced Australia's bush doofs", "where": "VICE", "url": "https://www.vice.com/en/article/goas-80s-beach-parties-influenced-australian-bush-doofs/" }
+      ],
+      "takes": [
+        "Fluorescent paint, painted cloth and UV lamps.",
+        "String art and stretched fabric as decoration.",
+        "Body paint in place of costume."
+      ],
+      "rule": "Every thread leads to whatever is lit, and pulls it tight.",
+      "states": {
+        "lit": "Black letters painted on glowing cloth, pulled tight at four corners.",
+        "rest": "On the menu, violet letters over one slack thread between two nails. On the genre select, a narrow cloth hung from the open tape, like a bridge from its tower.",
+        "player": "The cloth's edge takes the player's colour, with their number on a tab above it.",
+        "voted": "A tick on the tab, and one of the three small cloths at the top right fills in."
+      },
+      "colours": [
+        ["Night", "#07020f", "The background, and the letters on lit cloth"],
+        ["Violet", "#7a3bff", "The tent and the far threads"],
+        ["Pale violet", "#a88bff", "Whatever isn't lit"],
+        ["Soft white", "#efe6ff", "Sentences"],
+        ["Green", "#4dff3a", "Paint"], ["Orange", "#ff7a1a", "Paint"], ["Pink", "#ff2bd0", "Paint"], ["Yellow", "#e8ff2a", "Paint"], ["Aqua", "#19f5e1", "Paint"]
+      ],
+      "pairs": [["The lit word, on its darkest cloth", "#07020f", "#ff2bd0"], ["A mode that isn't lit", "#a88bff", "#07020f"], ["Sentences", "#efe6ff", "#07020f"]],
+      "rows": { "night": ["#4dff3a", "#ff2bd0", "#e8ff2a"], "hardcore": ["#ff7a1a", "#ff2bd0", "#e8ff2a"], "versus": ["#ff2bd0", "#19f5e1", "#ff7a1a"], "options": ["#19f5e1", "#a45bff", "#4dff3a"] },
+      "rowsHow": "Three paints for each mode: the cloth, the second thread and the corners.",
+      "genresHow": "Three paints for each genre: its name and cloth, the second thread and the corners.",
+      "genres": {"glitch-psydub": ["#4dff3a", "#19f5e1", "#e8ff2a"], "house": ["#ff2bd0", "#e8ff2a", "#ff7ad9"], "krushfunk": ["#ff7a1a", "#e8ff2a", "#e8ff2a"], "world-montagem": ["#ffc21a", "#ff2bd0", "#ff7a1a"], "uk-garage": ["#19f5e1", "#a45bff", "#4dff3a"], "phonk": ["#e8ff2a", "#4dff3a", "#4dff3a"], "synthwave": ["#ff2bd0", "#ff7a1a", "#ff7a1a"], "techno": ["#5cc8ff", "#a45bff", "#19f5e1"], "psytrance": ["#ff7a1a", "#4dff3a", "#ff2bd0"], "dubstep": ["#4dff3a", "#a45bff", "#19f5e1"], "purplesound": ["#c45bff", "#19f5e1", "#ff2bd0"], "uk-grime": ["#7fe9ff", "#5b7bff", "#5cc8ff"], "tech-house": ["#ff8a1a", "#19f5e1", "#e8ff2a"], "jungle": ["#e8ff2a", "#4dff3a", "#ffc21a"], "dnb-gabber": ["#ff4258", "#e8ff2a", "#ff7a1a"]},
+      "hard": "The string figure behind each head gains one more petal at each step.",
+      "type": [["Anton", "Every name and heading. BUFF SQUAD has three outlines round it", "SIL Open Font License"], ["Trebuchet MS", "Sentences", "a system font the game's menus already use"]],
+      "surfaces": "Thin bright lines on near black. The glow is one blurred copy of all the threads together.",
+      "motion": {
+        "beat": "A pulse of light runs along the threads towards the lit cloth.",
+        "change": "The old cloth lets go and sags to one thread while the new one is pulled tight.",
+        "pick": "All the threads let go at once.",
+        "still": "No pulses. The cloth changes at once."
+      },
+      "fighters": "One dark photo for each, lit only by lines painted on the skin and clothes in the genre's colours.",
+      "avoid": ["Gods of living religions, and dots that could pass for Aboriginal painting.", "White light.", "A blur on every thread, which is too slow to draw."],
+      "cost": "The threads and cloth are drawn in code. A new genre needs one photo and three colours.",
+      "needs": "a photo and three colours", "mb": 2.7,
+      "good": "The threads tie both screens together, and they lead your eye to whatever is lit.",
+      "catch": "It is the busiest of the five, and the words that aren't lit are dim."
+    },
+    {
+      "id": "cyber", "n": 13, "slug": "cybergoth", "name": "Cybergoth", "years": "Late 1990s on",
+      "line": "LED rings round a squad in black PVC, in one neon at a time.",
+      "idea": "Industrial clubs from the late 1990s: black PVC, goggles, gas masks and plastic dreads, with a single neon. The squad stand inside a stack of LED rings. The lit ring swings level, turns on and colours the room, and the others stay tilted and dim.",
+      "relation": "from",
+      "from": [
+        { "name": "Cybergoth", "where": "Aesthetics Wiki", "url": "https://aesthetics.fandom.com/wiki/Cybergoth" },
+        { "name": "Cyberdog, the Camden shop", "where": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Cyberdog_(shop)" }
+      ],
+      "takes": [
+        "Dreads made of foam and plastic tube, goggles and respirators.",
+        "Shiny black PVC with one neon.",
+        "Circuit boards and hazard tape.",
+        "Clothes with LEDs in them."
+      ],
+      "rule": "One neon at a time, and everything that changes is an LED.",
+      "states": {
+        "lit": "A wide, level ring at full brightness, with arrows running round it.",
+        "rest": "On the menu, a narrower ring, tilted and dim. On the genre select, a black plate with a thin edge in the genre's own neon.",
+        "player": "The plate's edge gets thicker and takes the player's colour, with their number above it.",
+        "voted": "A tick by the number, and one of the three lamps at the top right comes on."
+      },
+      "colours": [
+        ["Black", "#030404", "The room and the PVC"],
+        ["Pale green", "#e9f2e4", "Sentences"],
+        ["Neon green", "#9dff1f", "Start the Night"], ["Neon red", "#ff2a42", "Hardcore"], ["Neon blue", "#00dcff", "Versus"], ["Neon violet", "#b45cff", "Options"]
+      ],
+      "pairs": [["The lit word, in its darkest neon", "#ff2a42", "#030404"], ["The lit word, in its brightest neon", "#9dff1f", "#030404"], ["Sentences", "#e9f2e4", "#030404"]],
+      "rows": { "night": ["#9dff1f"], "hardcore": ["#ff2a42"], "versus": ["#00dcff"], "options": ["#b45cff"] },
+      "rowsHow": "One neon for each mode. It colours the whole room.",
+      "genresHow": "One neon for each genre. The open tape's neon colours the room.",
+      "genres": {"glitch-psydub": ["#7dff2a"], "house": ["#ff3df0"], "krushfunk": ["#ff4a24"], "world-montagem": ["#ffb000"], "uk-garage": ["#00e5ff"], "phonk": ["#d2ff00"], "synthwave": ["#ff2e9a"], "techno": ["#3da5ff"], "psytrance": ["#ff7a00"], "dubstep": ["#00ff85"], "purplesound": ["#a95bff"], "uk-grime": ["#7fe6ff"], "tech-house": ["#ff6a4a"], "jungle": ["#ffe000"], "dnb-gabber": ["#ff2a42"]},
+      "hard": "Six equaliser bars at the foot of the tape, lit from the left.",
+      "type": [["LED letters", "The modes, the genres and the title. Seven dots high: A to Z, 0 to 9 and a few marks", "drawn for this"], ["Anton", "Player names, and BUFF SQUAD moulded in PVC", "SIL Open Font License"], ["Trebuchet MS", "Sentences", "a system font the game's menus already use"]],
+      "surfaces": "Wet-looking black PVC with white highlights, dots of light, hairline neon edges with cut corners, and circuit lines that fade out.",
+      "motion": {
+        "beat": "The arrows step round the lit ring by one place.",
+        "change": "The old ring tilts and goes dark. The new one swings level and lights up letter by letter.",
+        "pick": "The word scrolls off round the ring.",
+        "still": "The rings don't swing. The new word is simply on."
+      },
+      "fighters": "One photo for each in black PVC, grey except for the goggles, seams and hair. On the menu that one colour is changed in code, so the squad can match any neon.",
+      "avoid": ["Two neons fighting over one room.", "LED letters for sentences.", "Flashing a whole ring. Move the light along it instead."],
+      "cost": "The rings, letters, bars and circuits are drawn in code. A new genre needs one photo and one neon.",
+      "needs": "a photo and a neon", "mb": 3.1,
+      "good": "What is lit is plain, because it is the only bright thing in the room. LED lettering is also cheap to animate.",
+      "catch": "It is dark, and LED letters are slower to read when they are small."
+    },
+    {
+      "id": "club", "n": 14, "slug": "superclub", "name": "Superclub", "years": "Around 2000",
+      "line": "Clear capsules that fill with coloured gel, and the squad in silver.",
+      "idea": "The glossy side of clubbing around 2000: ice blue, silver and see-through plastic. Every mode is a clear capsule on one pipe. The lit one fills with hot colour, and so does the pipe. The squad reach out over the crowd in silver jackets.",
+      "relation": "from",
+      "from": [
+        { "name": "Y2K Futurism", "where": "Aesthetics Wiki", "url": "https://aesthetics.fandom.com/wiki/Y2K_Futurism" },
+        { "name": "Y2K Aesthetic", "where": "CARI", "url": "https://cari.institute/aesthetics/y2k-aesthetic" }
+      ],
+      "takes": [
+        "Blobs, capsules and see-through plastic.",
+        "Liquid chrome lettering.",
+        "Ice blue and silver, with one hot colour.",
+        "Shiny clothes and wraparound visors."
+      ],
+      "rule": "Everything is clear until it's chosen. Then it fills up.",
+      "states": {
+        "lit": "A full capsule, bigger than the rest, with white letters and bubbles.",
+        "rest": "On the menu, an empty capsule with white letters. On the genre select, a clear tube holding a fighter, filled as high as the music is fast.",
+        "player": "The tube's rim glows in the player's colour, with their number above it.",
+        "voted": "A tick by the number, and one of the three drops at the top right fills."
+      },
+      "colours": [
+        ["Navy", "#061238", "The edges of the room, the crowd and the text boxes"],
+        ["Cobalt", "#0d3fd0", "The room"], ["Blue", "#2f8cff", "The room"], ["Ice", "#bfe6ff", "Reflections"], ["White", "#ffffff", "Words and light"],
+        ["Orange gel", "#ff6a00", "Start the Night"], ["Red gel", "#ff1f3d", "Hardcore"], ["Green gel", "#5fe000", "Versus"], ["Violet gel", "#a63dff", "Options"]
+      ],
+      "pairs": [["Sentences", "#ffffff", "#061238"], ["The lit word on its own gel, orange", "#ffffff", "#ff6a00"], ["The lit word on its own gel, green", "#ffffff", "#5fe000"], ["The dark edge round it, on green", "#254b1a", "#5fe000"]],
+      "pairsNote": "White is weak on the brightest gels, so the lit word always has a dark edge.",
+      "rows": { "night": ["#ff6a00"], "hardcore": ["#ff1f3d"], "versus": ["#5fe000"], "options": ["#a63dff"] },
+      "rowsHow": "One gel for each mode. The pipe and the crowd's light sticks take it too.",
+      "genresHow": "One gel for each genre.",
+      "genres": {"glitch-psydub": ["#5fd400"], "house": ["#ff5cb0"], "krushfunk": ["#e0102e"], "world-montagem": ["#ff9a00"], "uk-garage": ["#00bcd4"], "phonk": ["#a8d800"], "synthwave": ["#ff1f9c"], "techno": ["#3fb4ff"], "psytrance": ["#8f45ff"], "dubstep": ["#0a9a3a"], "purplesound": ["#b22cff"], "uk-grime": ["#2a55f0"], "tech-house": ["#ff6a10"], "jungle": ["#ffbe00"], "dnb-gabber": ["#ff1a1a"]},
+      "hard": "How full the tube is, in six steps.",
+      "type": [["Anton, softened", "Every name and heading. BUFF SQUAD is liquid chrome", "SIL Open Font License"], ["Trebuchet MS", "Sentences", "a system font the game's menus already use"]],
+      "surfaces": "Clear plastic with a bright rim, gel with bubbles in it, liquid chrome and lens flare.",
+      "motion": {
+        "beat": "Bubbles rise in the pipe, and the crowd's light sticks swing.",
+        "change": "The gel drains out of the old capsule, runs along the pipe and fills the new one.",
+        "pick": "The room goes to the white light at the end of the tunnel, slowly enough not to flash.",
+        "still": "No bubbles. The capsules swap at once."
+      },
+      "fighters": "One full-colour photo for each, in silver with coloured see-through plastic. The squad on the menu reach out towards you.",
+      "avoid": ["The names and logos of real clubs.", "Filling anything that isn't chosen, except to show speed.", "White letters on gel without their dark edge."],
+      "cost": "The capsules, pipe, tunnel and crowd are drawn in code. Clear plastic is slow to draw, so draw it once and keep it. A new genre needs one photo and one colour.",
+      "needs": "a photo and a colour", "mb": 3.5,
+      "good": "It is the most polished, the fighters are in full colour, and the filling tubes show speed without a word.",
+      "catch": "It is the least underground of the five."
+    },
+    {
+      "id": "tee", "n": 15, "slug": "new-rave", "name": "New Rave", "years": "2006–2008",
+      "line": "Four slogan T-shirts. Whoever is lit wears the white one and gets every colour at once.",
+      "idea": "The British new rave of 2006 to 2008: slogan T-shirts, light sticks, triangles, and neon on white. The menu is the squad. Each of them wears a mode across their chest. Whoever is lit steps forward in a clean white shirt, solarised in every colour, and the others are printed in two flat inks.",
+      "relation": "from",
+      "from": [
+        { "name": "New Rave", "where": "Aesthetics Wiki", "url": "https://aesthetics.fandom.com/wiki/New_Rave" }
+      ],
+      "takes": [
+        "Slogan T-shirts in heavy letters with hard drop shadows.",
+        "Glow sticks and neon paint.",
+        "Solarised photos.",
+        "Pixel edges, triangle lattices and mirrored kaleidoscopes."
+      ],
+      "rule": "One shirt is white. Whoever is chosen wears it and gets every colour at once, and everybody else is two flat inks.",
+      "states": {
+        "lit": "A white shirt with black letters, a solarised fighter, and pink, yellow and cyan copies stepping away behind.",
+        "rest": "On the menu, the same kind of person in two flat inks, and smaller. On the genre select, a strip of the genre's paper with a head printed on it in two inks.",
+        "player": "A frame in the player's colour inside a black line, with their number above it.",
+        "voted": "A tick by the number, and one of the three squares at the top right fills in."
+      },
+      "colours": [
+        ["Ink", "#0b0224", "Letters, outlines and the strip along the bottom"],
+        ["White", "#ffffff", "The chosen shirt"],
+        ["Pink", "#ff2597", "The copies behind words and people"], ["Cyan", "#00dcff", "The copies behind words and people"], ["Yellow", "#fff200", "The copies behind people"]
+      ],
+      "pairs": [["The chosen shirt", "#0b0224", "#ffffff"], ["A shirt that isn't chosen, at its weakest", "#5a0096", "#ffee3a"], ["Sentences", "#ffffff", "#0b0224"]],
+      "rows": { "night": ["#fff000", "#2a00b8", "#ff5ab4"], "hardcore": ["#ff2f63", "#2c0070", "#ffe833"], "versus": ["#00d9ff", "#5a0096", "#ffee3a"], "options": ["#7dff2e", "#1c1590", "#ff85d2"] },
+      "rowsHow": "Three inks for each mode: the paper, then the dark and light inks of whoever isn't chosen.",
+      "genresHow": "Three inks for each genre: its paper, a second colour and a dark.",
+      "genres": {"glitch-psydub": ["#b9ff00", "#ff74e8", "#2a009c"], "house": ["#ff4fb0", "#f9ff52", "#3b00c4"], "krushfunk": ["#ff6a1f", "#6df3ff", "#3a0a8a"], "world-montagem": ["#ffdb00", "#5dffa0", "#96004a"], "uk-garage": ["#00d5ff", "#fff25a", "#9a005c"], "phonk": ["#dcff00", "#cfa8ff", "#2c0070"], "synthwave": ["#ff3cc0", "#7ff7ff", "#3000a0"], "techno": ["#46a8ff", "#fbff6a", "#1a0f7a"], "psytrance": ["#ff9500", "#f58bff", "#2a0a8c"], "dubstep": ["#4dff4a", "#ff8ccc", "#1c1290"], "purplesound": ["#b46bff", "#dcff4a", "#35006e"], "uk-grime": ["#6f8bff", "#ff9ad6", "#14005a"], "tech-house": ["#ff7a4a", "#f8ff5c", "#5a0a90"], "jungle": ["#fff200", "#4dffae", "#0c2a8a"], "dnb-gabber": ["#ff3b50", "#6ff6ff", "#2a0066"]},
+      "hard": "Light sticks stacked at the foot of the tape, from one to six.",
+      "type": [["Anton, bent over a chest", "Every name and heading", "SIL Open Font License"], ["Trebuchet MS", "Sentences", "a system font the game's menus already use"]],
+      "surfaces": "Flat colour, hard edges and square steps. No glow. The only shading is in the solarised fighter.",
+      "motion": {
+        "beat": "The kaleidoscope turns by one triangle.",
+        "change": "The colour jumps from one fighter to the next, who steps forward into the white shirt.",
+        "pick": "The white shirt comes forward until it fills the screen.",
+        "still": "Nothing turns. The shirts swap at once."
+      },
+      "fighters": "One black-and-white photo for each, in a blank white shirt. The inks and the words are added in code, so a shirt can say anything.",
+      "avoid": ["Real band or brand slogans.", "Soft glows.", "Solarising anyone who isn't chosen."],
+      "cost": "Everything but the people is drawn in code, and the people are black-and-white photos, so it is the least to download of the ten. A new genre needs one photo and three inks.",
+      "needs": "a photo and three inks", "mb": 1.4,
+      "good": "It has the biggest words and the most energy, and the menu is the squad themselves.",
+      "catch": "It is the latest era, nearer 2007 than 1997. It is also the loudest, and a solarised face is hard to recognise when it is small."
+    },
+    {
+      "id": "flyer", "n": 6, "slug": "flyer", "name": "Flyer", "years": "1992",
+      "line": "An airbrushed rave flyer, with the lit mode in gold chrome.",
+      "idea": "The airbrushed flyers and tape packs of 1992. The squad rise over the edge of a planet, and the lit mode is written across them in gold chrome. The other modes are small and silver below it. The genre select is a tape pack, and every tape has a cover painting of its own.",
+      "relation": "closest",
+      "from": [
+        { "name": "Rave", "where": "Aesthetics Wiki", "url": "https://aesthetics.fandom.com/wiki/Rave" },
+        { "name": "Airbrush Surrealism", "where": "Aesthetics Wiki", "url": "https://aesthetics.fandom.com/wiki/Airbrush_Surrealism" }
+      ],
+      "takes": ["Airbrushed space scenes.", "Chrome letters with a horizon reflected in them.", "Stars, planets, beams and glints."],
+      "rule": "Every name you can choose is chrome, and the lit one is by far the biggest.",
+      "states": {
+        "lit": "Large chrome letters with a glint, gold on the menu.",
+        "rest": "On the menu, small silver chrome. On the genre select, a tape with a painted fighter and its speed in gold.",
+        "player": "The tape stands taller with an edge in the player's colour, and a flag with their number sits on top.",
+        "voted": "A tick on the flag, and one of the three circles at the top right fills in."
+      },
+      "colours": [
+        ["Space", "#060318", "The background"], ["Pale violet", "#e9e4ff", "Sentences"],
+        ["Gold", "#ffe45c", "Chrome sky, lit"], ["Orange", "#ff9d14", "Chrome sky, lit"], ["Dark red", "#5a0410", "Chrome ground, lit"],
+        ["Ice blue", "#c9ecff", "Chrome sky, names"], ["Blue", "#58a6f2", "Chrome sky, names"], ["Pink", "#ff86cf", "Chrome ground, names"]
+      ],
+      "pairs": [["Sentences", "#e9e4ff", "#060318"]],
+      "rowsHow": "The colours stay the same whichever mode is lit.",
+      "genresHow": "One colour for each genre, used in its painting and round its tape.",
+      "genres": {"glitch-psydub": ["#2bff88"], "house": ["#ff6ec7"], "krushfunk": ["#ff4d6d"], "world-montagem": ["#ff9e00"], "uk-garage": ["#4deeea"], "phonk": ["#c6ff3d"], "synthwave": ["#ff2a85"], "techno": ["#00f0ff"], "psytrance": ["#b967ff"], "dubstep": ["#74ee15"], "purplesound": ["#d946ef"], "uk-grime": ["#8fd3ff"], "tech-house": ["#ff8a3d"], "jungle": ["#ffe700"], "dnb-gabber": ["#ff3838"]},
+      "hard": "Six dots at the foot of the tape.",
+      "type": [["Anton, drawn as chrome", "Every name and heading", "SIL Open Font License"], ["Trebuchet MS", "Sentences", "a system font the game's menus already use"]],
+      "surfaces": "Airbrush: soft glows, stars, the edge of a planet, and chrome.",
+      "motion": { "beat": "The stars drift.", "change": "A glint runs along the chrome as the new name swells from small silver to big gold.", "pick": "The glint fills the screen, slowly enough not to flash.", "still": "Nothing drifts. The names swap at once." },
+      "fighters": "Painted in full colour, with a cover painting for each genre.",
+      "avoid": ["The names, logos and artwork of real flyers.", "Chrome on small text."],
+      "cost": "The chrome and the stars are drawn in code. A new genre needs a new painting, and this has the most to download.",
+      "needs": "a painting", "mb": 5.9,
+      "good": "It is the most obviously rave, and the squad and the names are at their biggest.",
+      "catch": "Every new genre needs a painting of its own."
+    },
+    {
+      "id": "laser", "n": 7, "slug": "laser", "name": "Laser", "years": "1994",
+      "line": "A smoky warehouse where one laser draws every word.",
+      "idea": "A warehouse in 1994, full of smoke, where one laser draws every word in the air above the squad. The lit mode is the biggest, and its colour fills the room. On the genre select each tape glows in its genre's colour, and the open one colours the room.",
+      "relation": "closest",
+      "from": [{ "name": "Rave", "where": "Aesthetics Wiki", "url": "https://aesthetics.fandom.com/wiki/Rave" }],
+      "takes": ["Lasers, smoke and warehouses.", "A crowd lit only from above and behind."],
+      "rule": "One laser colour at a time, and it lights the whole room.",
+      "states": {
+        "lit": "The biggest word, drawn in the mode's own colour.",
+        "rest": "On the menu, smaller words drawn in pale blue. On the genre select, a dark tape edged in its genre's colour.",
+        "player": "The tape stands taller with an edge in the player's colour, and a flag with their number sits on top.",
+        "voted": "A tick on the flag, and one of the three circles at the top right fills in."
+      },
+      "colours": [
+        ["Black", "#000000", "The room"], ["Pale blue", "#cfe0ff", "Whatever isn't lit"],
+        ["Green", "#1dff5a", "Start the Night"], ["Red", "#ff2424", "Hardcore"], ["Blue", "#4a6bff", "Versus"], ["White", "#f4f8ff", "Options"]
+      ],
+      "pairs": [["The lit word, in its darkest colour", "#4a6bff", "#000000"], ["A mode that isn't lit", "#cfe0ff", "#000000"]],
+      "rows": { "night": ["#1dff5a"], "hardcore": ["#ff2424"], "versus": ["#4a6bff"], "options": ["#f4f8ff"] },
+      "rowsHow": "One laser for each mode. It colours the whole room.",
+      "genresHow": "One laser for each genre.",
+      "genres": {"glitch-psydub": ["#1fffa0"], "house": ["#ff5fc0"], "krushfunk": ["#ff2048"], "world-montagem": ["#ff9e00"], "uk-garage": ["#4deeea"], "phonk": ["#c8ff1f"], "synthwave": ["#ff2a9a"], "techno": ["#e8fbff"], "psytrance": ["#8a4dff"], "dubstep": ["#3dff2e"], "purplesound": ["#c13dff"], "uk-grime": ["#6aa8ff"], "tech-house": ["#ff7a1f"], "jungle": ["#ffe700"], "dnb-gabber": ["#ff1a1a"]},
+      "hard": "Six dots at the foot of the tape. The wave below the tapes also gets tighter as they get faster.",
+      "type": [["Laser letters", "Every name and heading. Single strokes: A to Z, 0 to 9 and a few marks", "drawn for this"], ["Anton", "Small headings", "SIL Open Font License"], ["Trebuchet MS", "Sentences", "a system font the game's menus already use"]],
+      "surfaces": "Beams, smoke and black.",
+      "motion": { "beat": "The beams sweep a little further round.", "change": "The laser draws the new word letter by letter, and the room fades to its colour.", "pick": "The beams close to one point.", "still": "The word is simply there. The colour always fades and never strobes." },
+      "fighters": "Dark photos with an edge of coloured light.",
+      "avoid": ["Strobing.", "Two lasers of different colours in one room."],
+      "cost": "The beams, smoke and letters are drawn in code, and the smoke is slow to draw. A new genre needs one photo and one colour.",
+      "needs": "a photo and a colour", "mb": 2.5,
+      "good": "You can tell what is lit from across the room, because it colours everything.",
+      "catch": "It is the darkest of the ten, and the squad are small."
+    },
+    {
+      "id": "ray", "n": 8, "slug": "raytrace", "name": "Raytrace", "years": "1993",
+      "line": "The computer graphics on rave videos: mirrors, a chequered floor and a sunset.",
+      "idea": "The computer graphics on rave videos in 1993, where everything was a mirror over a chequered floor. Each mode is a podium with one of the squad dancing on it in chrome, and the lit podium stands higher than the others. On the genre select the tapes stand on the same floor.",
+      "relation": "closest",
+      "from": [
+        { "name": "Cyberdelic", "where": "Aesthetics Wiki", "url": "https://aesthetics.fandom.com/wiki/Cyberdelic" },
+        { "name": "Demoscene", "where": "Aesthetics Wiki", "url": "https://aesthetics.fandom.com/wiki/Demoscene" }
+      ],
+      "takes": ["Early computer graphics.", "Chrome people, chequered floors and false sunsets.", "Solid letters with mirrored sides."],
+      "rule": "Everything stands on one floor, and the lit thing stands higher.",
+      "states": {
+        "lit": "A taller podium with gold letters and a dancer on top.",
+        "rest": "On the menu, a lower podium with silver-blue letters. On the genre select, a tape with a chrome fighter.",
+        "player": "The tape stands taller with an edge in the player's colour, and a flag with their number sits on top.",
+        "voted": "A tick on the flag, and one of the three circles at the top right fills in."
+      },
+      "colours": [
+        ["Night blue", "#140e54", "The bar along the bottom"], ["Violet", "#26208c", "Podiums and cards"], ["Ink", "#120a3a", "Letters on gold"],
+        ["Gold", "#ffcf4a", "Whatever is lit"], ["Silver blue", "#c8d2ff", "Whatever isn't lit"], ["White", "#ffffff", "Sentences"]
+      ],
+      "pairs": [["The lit word", "#ffcf4a", "#26208c"], ["A mode that isn't lit", "#c8d2ff", "#26208c"], ["Sentences", "#ffffff", "#140e54"]],
+      "rowsHow": "The colours stay the same whichever mode is lit.",
+      "genresHow": "One chrome for each genre.",
+      "genres": {"glitch-psydub": ["#2bff88"], "house": ["#ff6ec7"], "krushfunk": ["#ff4d6d"], "world-montagem": ["#ff9e00"], "uk-garage": ["#4deeea"], "phonk": ["#c6ff3d"], "synthwave": ["#ff2a85"], "techno": ["#00f0ff"], "psytrance": ["#b967ff"], "dubstep": ["#74ee15"], "purplesound": ["#d946ef"], "uk-grime": ["#8fd3ff"], "tech-house": ["#ff8a3d"], "jungle": ["#ffe700"], "dnb-gabber": ["#ff3838"]},
+      "hard": "Six dots at the foot of the tape.",
+      "type": [["helvetiker bold, in solid 3D", "Every name and heading. It comes with three.js", "MgOpen licence"], ["Anton", "Small headings", "SIL Open Font License"], ["Trebuchet MS", "Sentences", "a system font the game's menus already use"]],
+      "surfaces": "Mirrors, hard reflections and a floor that runs to the horizon.",
+      "motion": { "beat": "The dancers bob.", "change": "The lit podium rises as the old one sinks.", "pick": "The camera flies into the lit podium.", "still": "The podiums swap at once and nobody bobs." },
+      "fighters": "Cut-out photos finished in coloured chrome.",
+      "avoid": ["Real 3D for the fighters: the flat cut-outs look right and cost far less."],
+      "cost": "It is real 3D, so it is the heaviest to draw. A new genre needs one photo and one chrome colour.",
+      "needs": "a photo and a chrome", "mb": 3.0,
+      "good": "The menu is made of the squad, and the modes are easy to tell apart.",
+      "catch": "Real 3D is the heaviest to draw, and the dancers are flat pictures."
+    },
+    {
+      "id": "kandi", "n": 9, "slug": "kandi", "name": "Kandi", "years": "1999",
+      "line": "Candy ravers: every word is threaded in letter beads.",
+      "idea": "Candy ravers in 1999. BUFF SQUAD is woven into a cuff of pony beads over a flash photo of the squad in the crowd. Each mode is a string of letter beads, and the lit string is the biggest. On the genre select the tapes lie on pink fake fur.",
+      "relation": "closest",
+      "from": [{ "name": "Kandi Raver", "where": "Aesthetics Wiki", "url": "https://aesthetics.fandom.com/wiki/Kandi_Raver" }],
+      "takes": ["Pony beads, letter beads and cuffs.", "Every bright colour at once.", "Fake fur, stickers and light sticks."],
+      "rule": "Every word you can choose is a string of beads, and the lit string is the biggest.",
+      "states": {
+        "lit": "The biggest string, with yellow stars between the words.",
+        "rest": "On the menu, a small string in the mode's own beads. On the genre select, a tape with its name in letter beads.",
+        "player": "The tape stands taller with an edge in the player's colour, and a flag with their number sits on top.",
+        "voted": "A tick on the flag, and one of the three circles at the top right fills in."
+      },
+      "colours": [
+        ["Dark plum", "#14040f", "The room"], ["Ink", "#1c0a18", "Letters on beads"],
+        ["Pink", "#ff2f9e", "Beads"], ["Yellow", "#ffe41a", "Beads"], ["Green", "#35f25a", "Beads"], ["Blue", "#1fb4ff", "Beads"], ["Orange", "#ff8412", "Beads"], ["Purple", "#a24dff", "Beads"], ["Aqua", "#3ff0e0", "Beads"]
+      ],
+      "pairs": [["A letter bead", "#1c0a18", "#ffffff"], ["Sentences", "#ffffff", "#14040f"]],
+      "rows": { "night": ["#ff2f9e", "#ffe41a", "#1fb4ff", "#35f25a", "#ff8412", "#a24dff"], "hardcore": ["#ff2b2b", "#1d1a22", "#ffffff"], "versus": ["#ff3b3b", "#3b8bff", "#4cff6a", "#ffd23b"], "options": ["#ffffff", "#3ff0e0", "#a24dff"] },
+      "rowsHow": "A mix of beads for each mode. Versus uses the four players' colours.",
+      "genresHow": "One plastic colour for each genre's tape.",
+      "genres": {"glitch-psydub": ["#25e878"], "house": ["#ff5fb4"], "krushfunk": ["#ff3a3a"], "world-montagem": ["#ff9a1c"], "uk-garage": ["#27dcd6"], "phonk": ["#b4f01e"], "synthwave": ["#ff2f9e"], "techno": ["#e9eef6"], "psytrance": ["#9a5cff"], "dubstep": ["#4be02a"], "purplesound": ["#c44dff"], "uk-grime": ["#3f9bff"], "tech-house": ["#ff7420"], "jungle": ["#ffdc1c"], "dnb-gabber": ["#ff2222"]},
+      "hard": "Six dots at the foot of the tape. The beads below the tapes also run from aqua to red.",
+      "type": [["helvetiker bold, on beads", "Every name and heading. It comes with three.js", "MgOpen licence"], ["Anton", "Small headings", "SIL Open Font License"], ["Trebuchet MS", "Sentences", "a system font the game's menus already use"]],
+      "surfaces": "Glossy plastic beads, pink fake fur, and flash photos.",
+      "motion": { "beat": "The strings sway.", "change": "The lit string slides forward and grows.", "pick": "The string snaps and the beads scatter.", "still": "The strings hang still and swap at once." },
+      "fighters": "Flash photos in full colour, with beads and star stickers.",
+      "avoid": ["Cartoon characters that belong to someone.", "Drawing every bead again in every frame."],
+      "cost": "The beads are drawn in code. Draw them once and keep them. A new genre needs one photo and one colour.",
+      "needs": "a photo and a colour", "mb": 4.3,
+      "good": "It is the most colourful, and like nothing else.",
+      "catch": "Names in stacked beads are the slowest to read."
+    },
+    {
+      "id": "label", "n": 10, "slug": "white-label", "name": "White Label", "years": "Around 2001",
+      "line": "Techno record sleeves: white card, one flat orange and square letters.",
+      "idea": "Techno record sleeves from around 2001: white card, one flat orange and heavy square lettering. The squad is a stencil in black, white and grey, and the lit mode is a black bar with arrows. On the genre select the tapes go from white through yellow and orange to red and black as they get faster.",
+      "relation": "closest",
+      "from": [{ "name": "Vectorheart", "where": "CARI", "url": "https://cari.institute/aesthetics/vectorheart" }],
+      "takes": ["Flat vector shapes and cut corners.", "Heavy type set like a product label.", "Barcodes, arrows and registration marks."],
+      "rule": "The black bar is the lit one, and colour means speed.",
+      "states": {
+        "lit": "A black bar with white letters, an orange number and three arrows.",
+        "rest": "On the menu, a white plate with a black outline. On the genre select, a tape with a grey stencil and a symbol for its genre.",
+        "player": "The tape stands taller with an edge in the player's colour, and a flag with their number sits on top.",
+        "voted": "A tick on the flag, and one of the three squares at the top right fills in."
+      },
+      "colours": [
+        ["Paper", "#f4f5f6", "The background"], ["Pale grey", "#e4e7ea", "The far shapes"], ["Ink", "#0b0c0f", "Letters, outlines and the lit bar"], ["Orange", "#ff4b00", "The one flat colour"]
+      ],
+      "pairs": [["The lit word", "#ffffff", "#0b0c0f"], ["Sentences", "#0b0c0f", "#f4f5f6"], ["Letters on orange", "#0b0c0f", "#ff4b00"]],
+      "rowsHow": "The colours stay the same whichever mode is lit.",
+      "genresHow": "The colour comes from a genre's place in the line, from white for the slowest to black for the fastest. Each genre also has a symbol.",
+      "genres": {"glitch-psydub": ["#ffffff"], "house": ["#ebeff1"], "krushfunk": ["#ece7c1"], "world-montagem": ["#fae578"], "uk-garage": ["#ffd64c"], "phonk": ["#ffbf30"], "synthwave": ["#ffa81d"], "techno": ["#ff8f17"], "psytrance": ["#ff7611"], "dubstep": ["#ff5e09"], "purplesound": ["#ff4501"], "uk-grime": ["#ef3105"], "tech-house": ["#de1c0a"], "jungle": ["#8b1814"], "dnb-gabber": ["#1a1b20"]},
+      "hard": "Six dots at the foot of the tape, a ruler in BPM, and the tape's colour.",
+      "type": [["Square letters", "Every name and heading: A to Z, 0 to 9 and a few marks", "drawn for this"], ["Bahnschrift", "Small text. It comes with Windows and can't be shipped, so the game would need an open font like it", "Microsoft, not for shipping"]],
+      "surfaces": "Flat card and ink. No glow, no gradients and no shadows.",
+      "motion": { "beat": "The arrows on the black bar step along.", "change": "The black bar slides to the new mode.", "pick": "The bar stretches across the screen.", "still": "The bar moves at once and the arrows stand still." },
+      "fighters": "Stencils in black, white and grey. Only the open tape's fighter is in colour.",
+      "avoid": ["Glows, shadows and gradients.", "A second flat colour on the menu."],
+      "cost": "Nearly everything is a flat shape, so it is quick to draw. A new genre needs one stencil and one symbol.",
+      "needs": "a stencil and a symbol", "mb": 1.6,
+      "good": "It is the cleanest, and among the least to download.",
+      "catch": "It is nearer a techno record than a rave flyer, and its small text needs another font."
+    },
+    {
+      "id": "block", "n": 1, "slug": "the-block", "name": "The Block", "short": true, "o": 1,
+      "line": "A rainy street with a building for each mode.",
+      "idea": "The diner is START THE NIGHT, a back-street surgery is HARDCORE, and the foot of a skyscraper is VERSUS. The lit mode's building has its lights on, and the squad stand outside it. On an upright phone it is one building with a floor for each mode.",
+      "good": "It shows the places you fight in, and the squad change with the mode.",
+      "catch": "It has the most parts to line up, and the signs are small on a phone.",
+      "move": "One building's lights go off as the next one's come on, and the rain falls."
+    },
+    {
+      "id": "toys", "n": 2, "slug": "toy-aisle", "name": "Toy Aisle", "short": true, "o": 2,
+      "line": "Each mode is its own Buff Squad toy, hanging in a shop.",
+      "idea": "START THE NIGHT is the set of four, HARDCORE is one figure with his limbs unplugged, VERSUS is a rooftop with four figures squaring up, and OPTIONS is a pack with a screwdriver and a volume knob. The lit pack comes forward.",
+      "good": "You can tell the modes apart before reading a word.",
+      "catch": "The names are printed on the packs, so renaming a mode means drawing its pack again.",
+      "move": "The lit pack swings forward on its hook."
+    },
+    {
+      "id": "altar", "n": 3, "slug": "altarpiece", "name": "Altarpiece", "short": true, "o": 3,
+      "line": "The squad as saints on gold, over a bank of candles.",
+      "idea": "There is a painted panel for each mode. The candles reach the lit panel, and its plaque turns to bright brass. The side panels are half closed until they are lit.",
+      "good": "It is the richest picture of the first five.",
+      "catch": "It is dark, the panels that aren't lit are dim, and it plays on religious paintings, which won't suit everyone.",
+      "move": "The side panels turn to face you, and the candlelight flickers."
+    },
+    {
+      "id": "over", "n": 4, "slug": "overprint", "name": "Overprint", "short": true, "o": 4, "genre": true,
+      "line": "A gig poster printed in two inks.",
+      "idea": "The lit mode chooses the paper, both inks and the photo, and its name is set as wide as the column. On the genre select the open tape does the same: it chooses the paper and both inks for the whole screen.",
+      "good": "It is the easiest to read from a sofa, and the simplest to add a mode to.",
+      "catch": "A flat two-colour print looks the least like the game.",
+      "move": "The second ink lands slightly off and slides into place."
+    },
+    {
+      "id": "back", "n": 5, "slug": "back-piece", "name": "Back Piece", "short": true, "o": 5,
+      "line": "The menu is tattooed on a colossal back.",
+      "idea": "The lit banner is filled with fresh red ink and its letters turn pale. OPTIONS is his waistband, and the settings are on the label that sticks out of it.",
+      "good": "It is one simple idea, and the least to download.",
+      "catch": "Every word is part of the picture, so any change of wording means redrawing up to four pictures.",
+      "move": "The red ink spreads across the banner."
+    }
+  ]
+}

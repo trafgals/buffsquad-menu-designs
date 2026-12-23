@@ -1,0 +1,445 @@
+{
+ "$description": "Superclub: Clear capsules that fill with coloured gel, and the squad in silver.",
+ "colour": {
+  "navy": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.0235,
+     0.0706,
+     0.2196
+    ],
+    "hex": "#061238"
+   },
+   "$description": "The edges of the room, the crowd and the text boxes"
+  },
+  "cobalt": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.051,
+     0.2471,
+     0.8157
+    ],
+    "hex": "#0d3fd0"
+   },
+   "$description": "The room"
+  },
+  "blue": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.1843,
+     0.549,
+     1.0
+    ],
+    "hex": "#2f8cff"
+   },
+   "$description": "The room"
+  },
+  "ice": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.749,
+     0.902,
+     1.0
+    ],
+    "hex": "#bfe6ff"
+   },
+   "$description": "Reflections"
+  },
+  "white": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "hex": "#ffffff"
+   },
+   "$description": "Words and light"
+  },
+  "orange-gel": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     1.0,
+     0.4157,
+     0.0
+    ],
+    "hex": "#ff6a00"
+   },
+   "$description": "Start the Night"
+  },
+  "red-gel": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     1.0,
+     0.1216,
+     0.2392
+    ],
+    "hex": "#ff1f3d"
+   },
+   "$description": "Hardcore"
+  },
+  "green-gel": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.3725,
+     0.8784,
+     0.0
+    ],
+    "hex": "#5fe000"
+   },
+   "$description": "Versus"
+  },
+  "violet-gel": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.651,
+     0.2392,
+     1.0
+    ],
+    "hex": "#a63dff"
+   },
+   "$description": "Options"
+  }
+ },
+ "menu": {
+  "$description": "One gel for each mode. The pipe and the crowd's light sticks take it too.",
+  "night": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.4157,
+      0.0
+     ],
+     "hex": "#ff6a00"
+    }
+   }
+  },
+  "hardcore": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.1216,
+      0.2392
+     ],
+     "hex": "#ff1f3d"
+    }
+   }
+  },
+  "versus": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.3725,
+      0.8784,
+      0.0
+     ],
+     "hex": "#5fe000"
+    }
+   }
+  },
+  "options": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.651,
+      0.2392,
+      1.0
+     ],
+     "hex": "#a63dff"
+    }
+   }
+  }
+ },
+ "genre": {
+  "$description": "One gel for each genre.",
+  "glitch-psydub": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.3725,
+      0.8314,
+      0.0
+     ],
+     "hex": "#5fd400"
+    }
+   }
+  },
+  "house": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.3608,
+      0.6902
+     ],
+     "hex": "#ff5cb0"
+    }
+   }
+  },
+  "krushfunk": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.8784,
+      0.0627,
+      0.1804
+     ],
+     "hex": "#e0102e"
+    }
+   }
+  },
+  "world-montagem": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.6039,
+      0.0
+     ],
+     "hex": "#ff9a00"
+    }
+   }
+  },
+  "uk-garage": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.0,
+      0.7373,
+      0.8314
+     ],
+     "hex": "#00bcd4"
+    }
+   }
+  },
+  "phonk": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.6588,
+      0.8471,
+      0.0
+     ],
+     "hex": "#a8d800"
+    }
+   }
+  },
+  "synthwave": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.1216,
+      0.6118
+     ],
+     "hex": "#ff1f9c"
+    }
+   }
+  },
+  "techno": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.2471,
+      0.7059,
+      1.0
+     ],
+     "hex": "#3fb4ff"
+    }
+   }
+  },
+  "psytrance": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.5608,
+      0.2706,
+      1.0
+     ],
+     "hex": "#8f45ff"
+    }
+   }
+  },
+  "dubstep": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.0392,
+      0.6039,
+      0.2275
+     ],
+     "hex": "#0a9a3a"
+    }
+   }
+  },
+  "purplesound": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.698,
+      0.1725,
+      1.0
+     ],
+     "hex": "#b22cff"
+    }
+   }
+  },
+  "uk-grime": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.1647,
+      0.3333,
+      0.9412
+     ],
+     "hex": "#2a55f0"
+    }
+   }
+  },
+  "tech-house": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.4157,
+      0.0627
+     ],
+     "hex": "#ff6a10"
+    }
+   }
+  },
+  "jungle": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.7451,
+      0.0
+     ],
+     "hex": "#ffbe00"
+    }
+   }
+  },
+  "dnb-gabber": {
+   "1": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1.0,
+      0.102,
+      0.102
+     ],
+     "hex": "#ff1a1a"
+    }
+   }
+  }
+ },
+ "player": {
+  "$description": "The game's own colours for its four players.",
+  "p1": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     1.0,
+     0.2314,
+     0.2314
+    ],
+    "hex": "#ff3b3b"
+   }
+  },
+  "p2": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.2314,
+     0.5451,
+     1.0
+    ],
+    "hex": "#3b8bff"
+   }
+  },
+  "p3": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     0.298,
+     1.0,
+     0.4157
+    ],
+    "hex": "#4cff6a"
+   }
+  },
+  "p4": {
+   "$type": "color",
+   "$value": {
+    "colorSpace": "srgb",
+    "components": [
+     1.0,
+     0.8235,
+     0.2314
+    ],
+    "hex": "#ffd23b"
+   }
+  }
+ }
+}

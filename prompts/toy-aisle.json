@@ -1,0 +1,54 @@
+{
+ "about": "The prompt of every picture in Toy Aisle. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "toy_start": {
+   "size": [1152, 1536],
+   "seed": 11,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "prompt": "Studio product photograph, perfectly straight on, of a brand-new 1990s action-figure four-pack hanging on a white background: a tall glossy printed cardboard backing card with a euro hanging hole at the top and four clear plastic bubbles side by side, each holding one chunky articulated plastic action figure with visible joints at the shoulders, elbows, hips and knees. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades, a teal satin bomber jacket and black leather trousers; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap, a bright yellow sleeveless zip top and black leggings. They are plastic toys. The card is printed in loud 1990s toy colours, hot orange and electric yellow with a purple explosion burst. Across the top of the card, a chunky airbrushed 3D logo reads \"BUFF SQUAD\". Across the bottom, a bold slanted red strip reads \"START THE NIGHT\". Sharp focus, glossy plastic reflections, no other words."
+  },
+  "toy_hard": {
+   "size": [1152, 1536],
+   "seed": 22,
+   "refs": [
+    "kf-blown-woofer"
+   ],
+   "prompt": "Studio product photograph, perfectly straight on, of a brand-new 1990s action-figure pack hanging on a plain white background: a tall glossy printed cardboard backing card with a euro hanging hole at the top and one large clear plastic bubble. In the middle of the bubble stands one chunky articulated plastic action figure of the man in the reference image, a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache. The figure is missing its left arm and its right leg: those two plastic parts have been unplugged and lie in their own moulded recesses beside him, each with a clean round plastic ball joint at the end. It is a toy with swappable limbs, no blood. The card is printed in black and deep red with a white lightning burst. Across the top of the card, a chunky airbrushed 3D logo reads \"BUFF SQUAD\". Across the bottom, a bold slanted white strip reads \"HARDCORE\". Sharp focus, glossy plastic reflections, no other words."
+  },
+  "toy_versus": {
+   "size": [1152, 1536],
+   "seed": 31,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "prompt": "Studio product photograph, perfectly straight on, of a brand-new 1990s toy playset in a tall printed cardboard window box with a euro hanging hole at the top, on a plain white background. Behind the big clear plastic window is the flat square roof of a skyscraper made of moulded grey plastic. On the roof stand exactly four chunky articulated plastic action figures with visible joints, one of each and no others, fists up, facing each other in two pairs: the man in red against the woman in teal on the left, the enormous man in green against the woman in yellow on the right. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades, a teal satin bomber jacket and black leather trousers; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap, a bright yellow sleeveless zip top and black leggings. They are plastic toys. The box is printed in electric blue and white with yellow starbursts. Across the top of the box, a chunky airbrushed 3D logo reads \"BUFF SQUAD\". Across the bottom, a bold slanted yellow strip reads \"VERSUS\". Sharp focus, glossy plastic reflections, no other words."
+  },
+  "toy_continue": {
+   "size": [1152, 1536],
+   "seed": 21,
+   "refs": [
+    "toy_start"
+   ],
+   "prompt": "The same toy pack as in the reference image, photographed perfectly straight on on a plain white background, after somebody has opened it: the clear plastic bubble is split and bent open, the top right corner of the cardboard card is torn and creased white, and only the figure in red and the figure in yellow are still inside; the other two moulded places are empty. The logo at the top still reads \"BUFF SQUAD\". The slanted strip at the bottom now reads \"CONTINUE YOUR NIGHT\". Sharp focus, no other words."
+  },
+  "toy_options": {
+   "size": [1024, 1024],
+   "seed": 32,
+   "prompt": "Studio product photograph, perfectly straight on, of a small square 1990s blister pack on a plain white background: a glossy printed cardboard card with a euro hanging hole at the top and one clear plastic bubble holding one small yellow plastic screwdriver, one big round black volume knob with a white pointer line, and a coil of black cable. The objects are plain, with nothing printed on them. The card is printed in silver grey and electric yellow with a black grid. Across the bottom, a bold slanted black strip reads \"OPTIONS\" in yellow letters. Sharp focus, glossy plastic reflections, the only word in the picture is OPTIONS."
+  },
+  "toy_wall": {
+   "size": [2048, 1152],
+   "seed": 21,
+   "prompt": "Perfectly straight-on photograph of an empty white pegboard wall in a toy shop, a regular grid of small round dark holes across the whole picture from edge to edge, lit evenly from above by cold fluorescent tubes, a little darker towards the bottom, a few faint scuffs. Nothing is hanging on it. No writing."
+  }
+ }
+}

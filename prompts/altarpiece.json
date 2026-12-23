@@ -1,0 +1,68 @@
+{
+ "about": "The prompt of every picture in Altarpiece. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "altar_start": {
+   "size": [1536, 1152],
+   "seed": 11,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "prompt": "A 15th-century Flemish altarpiece panel painted in egg tempera and oil with burnished gold leaf, fine cracked varnish. Four people sit in a row behind a long chrome diner counter, facing us, composed like a Last Supper: burgers, milkshakes in tall glasses, a portable cassette player and folded paper napkins on the counter in front of them. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades, a teal satin bomber jacket and black leather trousers; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap, a bright yellow sleeveless zip top and black leggings. Each has a round halo of tooled gold leaf shaped like a grooved vinyl record. Behind them, a gold ground punched with small patterns, and two small arched windows onto a tiny night city. Solemn faces, hands raised in blessing or resting on the counter. Painted entirely in the manner of Jan van Eyck and Rogier van der Weyden, no photograph, no lettering."
+  },
+  "altar_hard": {
+   "size": [768, 1536],
+   "seed": 32,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "A tall narrow wing panel of a 15th-century Flemish altarpiece, painted in egg tempera and oil with burnished gold leaf, fine cracked varnish, entirely in the manner of Jan van Eyck and Rogier van der Weyden. One saint stands full length facing us under a small gothic arch: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie, exactly the man in the reference image, with a round halo of tooled gold leaf shaped like a grooved vinyl record. Saints in old paintings hold up the thing they are known for. This saint is known for a lost arm: with his one arm he holds up, like a sceptre, a white marble statue's arm with its hand open and five fingers spread. His other jacket sleeve is flat, empty and pinned up at the shoulder, so he has only one arm. Clean, no blood. Behind him a gold ground punched with small patterns, and at his feet a tiled floor. No photograph, no lettering."
+  },
+  "altar_versus": {
+   "size": [768, 1536],
+   "seed": 21,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "prompt": "A tall narrow wing panel of a 15th-century Flemish altarpiece, painted in egg tempera and oil with burnished gold leaf, fine cracked varnish, entirely in the manner of Jan van Eyck and Rogier van der Weyden. A colossal round stone tower like the Tower of Babel rises from a tiny night city at the bottom into a burnished gold sky. On its flat top, large and close to us, people wrestle: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie and a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades, a teal satin bomber jacket and black leather trousers grapple with each other, a lean athletic Black woman with braids, a black cap, a bright yellow sleeveless zip top and black leggings raises her fists, and a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache tumbles head first off the edge and down past the side of the tower. They are exactly the four people in the reference images. Each has a round halo of tooled gold leaf shaped like a grooved vinyl record. No photograph, no lettering."
+  },
+  "altar_continue": {
+   "size": [1536, 512],
+   "seed": 21,
+   "refs": [
+    "kf-blown-woofer",
+    "techno-303-f",
+    "gp-dub-squelch",
+    "jungle-runner-f"
+   ],
+   "prompt": "A long, low panel from the foot of a 15th-century Flemish altarpiece, painted in egg tempera and oil with burnished gold leaf, fine cracked varnish, entirely in the manner of Jan van Eyck and Rogier van der Weyden. Four people sleep in a row, sitting on a pavement against a brick wall at dawn with their legs stretched out, leaning on each other's shoulders, with empty milkshake glasses beside them. The four people are exactly the four people in the reference images: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache; a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades, a teal satin bomber jacket and black leather trousers; an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie; and a lean athletic Black woman with braids, a black cap, a bright yellow sleeveless zip top and black leggings. Each has a round halo of tooled gold leaf shaped like a grooved vinyl record. A thin strip of burnished gold sky above the wall. No photograph, no lettering."
+  },
+  "altar_options": {
+   "size": [1536, 512],
+   "seed": 21,
+   "prompt": "A long, low still-life panel from the foot of a 15th-century Flemish altarpiece, painted in egg tempera and oil with burnished gold leaf, fine cracked varnish, entirely in the manner of Jan van Eyck and Rogier van der Weyden. On a stone shelf stand, from left to right: a brass hand bell, an hourglass, a wooden metronome, a pair of black headphones, a brass dial with a pointer, and a lit candle. Burnished gold ground behind them. No photograph, no lettering."
+  },
+  "altar_frame": {
+   "size": [1024, 1024],
+   "seed": 21,
+   "prompt": "One square, empty, richly carved gothic picture frame in old burnished gold leaf, seen perfectly straight on, filling the picture, all four sides exactly the same width, repeating carved leaves along each side, worn red clay showing through at the edges. The opening inside the frame is solid flat black. Outside the frame is solid flat black. No picture in it."
+  },
+  "altar_word": {
+   "size": [2048, 512],
+   "seed": 21,
+   "mask": true,
+   "prompt": "The words \"BUFF SQUAD\" on one line in big raised gothic blackletter letters, carved from wood and covered in burnished gold leaf, seen perfectly straight on, worn red clay showing at the edges. Solid flat black background, nothing else in the picture."
+  },
+  "altar_wall": {
+   "size": [2560, 1088],
+   "seed": 21,
+   "prompt": "A dark bare stone chapel wall at night, seen perfectly straight on, lit only from below by two long rows of small white candles burning on a black iron rack along the bottom edge of the picture. Warm light climbs the stone and fades to black at the top. Nothing hangs on the wall. Oil painting. No writing."
+  }
+ }
+}

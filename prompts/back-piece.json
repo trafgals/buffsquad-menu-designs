@@ -1,0 +1,75 @@
+{
+ "about": "The prompt of every picture in Back Piece. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "back_first": {
+   "size": [1920, 1088],
+   "seed": 11,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "Dramatic studio photograph from directly behind of a colossally big, heavily built, very wide man with his shirt off, wearing a dark knitted beanie, doing a double biceps flex so his huge arms fill the left and right of the frame, his enormous back filling the middle from the neck to the waistband. Plain near-black background, one warm amber light raking from the left and one cold teal light from the right. His whole back is covered in one large finished Japanese-style tattoo in black, grey and red ink. Across his shoulder blades in huge blackletter tattoo lettering: \"BUFF SQUAD\". Below it down his back, three tattooed scroll banners stacked one above the other, reading \"START THE NIGHT\", \"HARDCORE\" and \"VERSUS\". The ink follows the folds and muscles of the skin. Sharp, realistic skin."
+  },
+  "back_saved": {
+   "size": [1920, 1088],
+   "seed": 21,
+   "refs": [
+    "back_first"
+   ],
+   "prompt": "The same photograph of the same tattooed man's back as in the reference image, with the same pose, light and lettering style. Across his shoulder blades: \"BUFF SQUAD\". Below it down his back there are now four tattooed scroll banners of the same size stacked one above the other, reading \"CONTINUE YOUR NIGHT\", \"RESTART THE NIGHT\", \"HARDCORE\" and \"VERSUS\". The white elastic waistband of his black shorts at the bottom is printed with \"OPTIONS\"."
+  },
+  "back": {
+   "size": [1920, 1088],
+   "seed": 31,
+   "refs": [
+    "back_saved"
+   ],
+   "refpx": 1920,
+   "prompt": "The same photograph of the same tattooed man's back as in the reference image, with the same pose, light, crop and lettering style. Across his shoulder blades: \"BUFF SQUAD\". Below it down his back there are now exactly three big tattooed scroll banners of the same size stacked one above the other, reading \"START THE NIGHT\", \"HARDCORE\" and \"VERSUS\", with red and black flowers tattooed between them. The white elastic waistband of his black shorts at the bottom is printed with \"OPTIONS\"."
+  },
+  "back_tall": {
+   "size": [832, 1792],
+   "seed": 21,
+   "refs": [
+    "back_first"
+   ],
+   "prompt": "Dramatic studio photograph from directly behind of a colossally big, heavily built, very wide man with his shirt off, wearing a dark knitted beanie, standing with both hands clasped behind his head, seen from the top of his beanie down to his waist, his enormous back filling the whole width of the tall picture. Plain near-black background, one warm amber light raking from the left and one cold teal light from the right. His whole back is covered in one large finished Japanese-style tattoo in black, grey and red ink, in the same style as the reference image. Across his shoulder blades in huge blackletter tattoo lettering on two lines: \"BUFF\" and \"SQUAD\". Below it down his back, three tattooed scroll banners of the same size stacked one above the other, reading \"START THE NIGHT\", \"HARDCORE\" and \"VERSUS\". At the bottom, the white elastic waistband of his black shorts is printed with \"OPTIONS\" in black block capitals. The ink follows the folds and muscles of the skin. Sharp, realistic skin."
+  },
+  "back_tall_saved": {
+   "size": [832, 1792],
+   "seed": 31,
+   "refs": [
+    "back_tall"
+   ],
+   "refpx": 1792,
+   "prompt": "The same photograph of the same tattooed man's back as in the reference image, with the same pose, light, crop and lettering style. Across his shoulder blades: \"BUFF SQUAD\". Below it down his back there are now four tattooed scroll banners of the same size stacked one above the other, reading \"CONTINUE YOUR NIGHT\", \"RESTART THE NIGHT\", \"HARDCORE\" and \"VERSUS\". The white elastic waistband of his black shorts is printed with \"OPTIONS\"."
+  },
+  "back_again": {
+   "size": [1920, 1088],
+   "seed": 1,
+   "refs": [
+    "back"
+   ],
+   "refpx": 1920,
+   "prompt": "The same photograph of the same tattooed man's back as in the reference image, with exactly the same pose, light, crop and lettering. Across his shoulder blades: \"BUFF SQUAD\". Below it the same three tattooed scroll banners, reading \"START THE NIGHT\", \"HARDCORE\" and \"VERSUS\". Only the small tattoo below the \"VERSUS\" banner is different: it is now only one red flower, seen from the front, with black leaves spreading to its left and right. Below the flower the skin of his lower back is smooth and bare down to the waistband. The white elastic waistband is printed with \"OPTIONS\"."
+  },
+  "back_saved_again": {
+   "size": [1920, 1088],
+   "seed": 1,
+   "refs": [
+    "back_saved"
+   ],
+   "refpx": 1920,
+   "prompt": "The same photograph of the same tattooed man's back as in the reference image, with exactly the same pose, light, crop and lettering. Across his shoulder blades: \"BUFF SQUAD\". Below it the same four tattooed scroll banners, reading \"CONTINUE YOUR NIGHT\", \"RESTART THE NIGHT\", \"HARDCORE\" and \"VERSUS\". Only the small tattoo below the \"VERSUS\" banner is different: it has been removed. Below the \"VERSUS\" banner the skin of his lower back is smooth and bare down to the waistband. The white elastic waistband is printed with \"OPTIONS\"."
+  },
+  "back_tall_again": {
+   "size": [832, 1792],
+   "seed": 1,
+   "refs": [
+    "back_tall"
+   ],
+   "refpx": 1792,
+   "prompt": "The same photograph of the same tattooed man's back as in the reference image, with exactly the same pose, light, crop and lettering. Across his shoulder blades: \"BUFF SQUAD\". Below it the same three tattooed scroll banners, reading \"START THE NIGHT\", \"HARDCORE\" and \"VERSUS\". Only the small tattoo below the \"VERSUS\" banner is different: it is now one red flower, seen from the front, with black leaves spreading to its left and right. Below the flower the skin of his lower back is smooth and bare down to the waistband. The white elastic waistband is printed with \"OPTIONS\"."
+  }
+ }
+}

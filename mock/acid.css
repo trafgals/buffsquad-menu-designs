@@ -1,0 +1,19 @@
+.acid { background: #ffe600; color: #0a0a0a; font-weight: 700; }
+.acid .tag { display: inline-block; font: 400 .98em/1 Anton, Impact, sans-serif; letter-spacing: .05em; padding: .2em .55em .22em; margin-right: .6em; border-radius: 1em; color: #0a0a0a; background: #ffe600; white-space: nowrap; }
+.acid .label { display: inline-block; font: 400 .98em/1 Anton, Impact, sans-serif; letter-spacing: .05em; padding: .2em .6em .22em; border-radius: 1em; color: #ffe600; background: #0a0a0a; white-space: nowrap; }
+.acid kbd { background: #ffe600; color: #0a0a0a; }
+.acid .strip { background: #0a0a0a; color: #ffe600; }
+.acid .strip .soft { color: #fff; }
+.acid .pill { display: flex; align-items: center; height: 2.3em; padding: 0 1.1em; border-radius: 1.15em; background: #0a0a0a; color: #ffe600; white-space: nowrap; }
+.acid .spine, .acid .card { overflow: hidden; color: #0a0a0a; }
+.acid .open { background: #0a0a0a; box-shadow: 0 0 0 5px #0a0a0a; }
+.phone.acid .open, .phone .acid .open { box-shadow: 0 0 0 1.5px #0a0a0a; }
+.acid .open .label { color: #0a0a0a; background: #ffe600; }
+.acid .bdg { display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 3px solid #0a0a0a; color: #0a0a0a; font-family: Anton, Impact, sans-serif; line-height: 1; }
+.acid .speed { border-radius: 50%; background: #0a0a0a; color: #ffe600; }
+.acid kbd.on { background: #0a0a0a; color: #ffe600; }
+.acid .legend, .acid .ends { color: #ffe600; }
+.acid .tally { background: #0a0a0a; color: #ffe600; padding: 0 1.1em; border-radius: 2em; }
+.acid .flag { border-radius: 1em; box-shadow: 0 0 0 2.5px #0a0a0a; }
+.acid .btn { color: #0a0a0a; background: #fff; box-shadow: 0 0 0 2px #0a0a0a; }
+.acid .btn.go { background: #ffe600; }

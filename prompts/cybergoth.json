@@ -1,0 +1,177 @@
+{
+ "about": "The prompt of every picture in Cybergoth. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "cyber_dnb-gabber": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dnb-riot"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a huge fat scowling man in a black studded bucket hat, a purple tactical vest full of pockets and a bright pink T-shirt. His clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and he wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under his black studded bucket hat. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, leaning forward and roaring with both fists clenched. Behind him, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_dubstep": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dub-welding"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a hugely muscular man with black hair and brass welding goggles over his eyes, in an open olive-green sleeveless work jacket. His clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and he wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under his black hair and brass welding goggles. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both fists clenched in front of his chest, flexing. Behind him, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_glitch-psydub": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar, and a dark knitted beanie. His clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and he wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under his dark knitted beanie. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge fists raised beside his head. Behind him, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "house-neon-mesh-f"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a muscular woman with cropped platinum blonde hair and gold aviator sunglasses, in a hot pink sleeveless zip vest. Her clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and she wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under her cropped platinum hair and gold aviator sunglasses. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one arm straight up in the air with an open hand, the other on her hip. Behind her, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_jungle": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a lean muscular man in a black cap and a bright yellow sleeveless zip top. His clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and he wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under his black cap. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, running on the spot with both fists up, straight at us. Behind him, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_krushfunk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "kf-crush-boss"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a huge fat strongman with a red leather cap, a thick gold chain, a red mesh vest and a black and red quilted sleeveless jacket with pink studs. His clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and he wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under his red leather cap. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, smashing one fist into his open palm in front of his chest. Behind him, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_lime": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "Photograph of a cybergoth dancing in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie. But every piece of his clothing is remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles: the jacket itself is black, not coloured. He wears a black rubber gas mask with two round glowing neon green lenses and two filters, long black rubber gloves, and long thick dreadfalls of black and neon green foam tubes. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC. Seen from head to knees, straight on, exactly in the middle of the picture, facing us, caught in a sharp robot-like dance move, both huge fists punched forwards at us, both hands inside the picture. Behind him, only pure black. No writing, no letters, no logos."
+  },
+  "cyber_phonk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ph-cold-hashbrown"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a man in a black bucket hat, a thick gold chain, and an open black hooded jacket over a purple T-shirt. His clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and he wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under his black bucket hat. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, holding the front of his jacket open with both hands. Behind him, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_psytrance": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "psy-spiral-f"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a muscular dark-skinned woman with long brown dreadlocks tied up in a purple headband, in a purple sleeveless top with a hypnotic spiral on it, with bright green bands round her arms. Her clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and she wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under her brown dreadlocks tied up in a purple headband. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms spread wide and up, palms open. Behind her, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_purplesound": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "purple-gfunk-glide-f"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: an athletic woman with big curly violet hair and white shutter shades, in a shiny purple satin bomber jacket over a white T-shirt. Her clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and she wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under her big curly violet hair and white shutter shades. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one hand up by her ear, the other pointing up at the sky. Behind her, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_red": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "kf-blown-woofer"
+   ],
+   "prompt": "Photograph of a cybergoth dancing in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache. But every piece of his clothing is remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles: the jacket itself is black, not coloured. He wears round glowing neon green goggles, long black rubber gloves, and long thick dreadfalls of black and neon green foam tubes. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC. Seen from head to knees, straight on, exactly in the middle of the picture, facing us, caught in a sharp robot-like dance move, both forearms raised at right angles like a robot, fists clenched, both hands inside the picture. Behind him, only pure black. No writing, no letters, no logos."
+  },
+  "cyber_synthwave": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "synthwave-outrun-f"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a muscular woman with a hot pink swept-up quiff shaved at the sides and mirrored sunglasses, in a magenta leather biker jacket with the sleeves pushed up, over a black top. Her clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and she wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under her hot pink swept-up quiff and mirrored sunglasses. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one fist raised high, the other hand holding her lapel. Behind her, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_teal": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "techno-303-f"
+   ],
+   "prompt": "Photograph of a cybergoth dancing in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades and a teal satin bomber jacket. But every piece of her clothing is remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles: the jacket itself is black, not coloured. She wears round glowing neon green goggles, long black rubber gloves, and long thick dreadfalls of black and neon green foam tubes. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC. Seen from head to knees, straight on, exactly in the middle of the picture, facing us, caught in a sharp robot-like dance move, one arm straight out to the side, the other bent sharply over her head, both hands inside the picture. Behind her, only pure black. No writing, no letters, no logos."
+  },
+  "cyber_tech-house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "th-mop-bucket-f"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a muscular woman with a long red ponytail and a brown flat cap, in a burnt-orange vest, with a white towel over one shoulder. Her clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and she wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under her brown flat cap and long red ponytail. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, clapping her hands above her head. Behind her, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_techno": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "techno-303"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a big heavy man with brown hair and a glowing cyan visor, in a teal satin track jacket with pale turquoise sleeves. His clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and he wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under his brown hair and glowing cyan visor. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms raised with open hands. Behind him, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_uk-garage": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "garage-cargo-camo"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a muscular man with ginger hair and a cyan mirrored visor, a thick silver chain, and an open camouflage bomber jacket over a black vest. His clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and he wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under his ginger hair and cyan mirrored visor. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, pointing straight at us with one hand, the other behind his ear. Behind him, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_uk-grime": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ug-estate-eski"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a bearded man in a black bobble hat, and a navy blue padded sleeveless jacket over a long-sleeved black top. His clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and he wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under his black bobble hat and bushy black beard. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms folded across his chest. Behind him, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_world-montagem": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "wm-saz-runner-f"
+   ],
+   "prompt": "Photograph of a cybergoth in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: an athletic woman with long curly black hair and a patterned headscarf, in an embroidered orange suede waistcoat over a cream vest top. Her clothes are remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles, and she wears huge round industrial goggles with glowing neon green lenses and long thick dreadfalls of black and neon green foam tubes hanging from under her long curly black hair and patterned headscarf. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC, thin smoke. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both hands behind her head with her elbows out. Behind her, black darkness with a little green smoke. No writing, no letters, no logos."
+  },
+  "cyber_yellow": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner-f"
+   ],
+   "prompt": "Photograph of a cybergoth dancing in a dark industrial nightclub in 2003. The person is exactly the person in the reference image: a lean athletic Black woman with braids, a black cap and a bright yellow sleeveless zip top. But every piece of her clothing is remade in shiny black PVC, rubber and black mesh with toxic neon green piping, straps and buckles: the jacket itself is black, not coloured. She wears a black rubber gas mask with two round glowing neon green lenses and two filters, long black rubber gloves, and long thick dreadfalls of black and neon green foam tubes. The whole picture has only two colours, black with cold grey highlights, and toxic neon green. Hard rim light, wet shine on the PVC. Seen from head to knees, straight on, exactly in the middle of the picture, facing us, caught in a sharp robot-like dance move, both arms windmilling, a neon green glow stick in each hand, both hands inside the picture. Behind her, only pure black. No writing, no letters, no logos."
+  }
+ }
+}

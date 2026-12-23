@@ -1,0 +1,177 @@
+{
+ "about": "The prompt of every picture in Raytrace. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "ray_lime": {
+   "size": [1024, 1280],
+   "seed": 2,
+   "steps": 20,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, no textures. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie. The person is turned into a statue of mirror-polished lime-green chrome: the same body, clothes and hair, but every single part, the face, the skin and the hands too, is smooth reflective lime-green metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Full body from head to toe with space all around, dancing with both huge fists raised beside his head and his legs wide apart. Plain light grey empty background, no floor, no shadow. No writing, no letters."
+  },
+  "ray_red": {
+   "size": [1024, 1280],
+   "seed": 2,
+   "steps": 16,
+   "refs": [
+    "kf-blown-woofer"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, no textures. The person is exactly the person in the reference image: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache. The person is turned into a statue of mirror-polished candy-red chrome: the same body, clothes and hair, but every single part, the face, the skin and the hands too, is smooth reflective candy-red metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Full body from head to toe with space all around, dancing with one arm punched straight up and one knee lifted. Plain light grey empty background, no floor, no shadow. No writing, no letters."
+  },
+  "ray_teal": {
+   "size": [1024, 1280],
+   "seed": 2,
+   "steps": 20,
+   "refs": [
+    "techno-303-f"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, no textures. The person is exactly the person in the reference image: a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades and a teal satin bomber jacket. The person is turned into a statue of mirror-polished turquoise chrome: the same body, clothes and hair, but every single part, the face, the skin and the hands too, is smooth reflective turquoise metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Full body from head to toe with space all around, dancing with both arms thrown up in the air and her hips to one side. Plain light grey empty background, no floor, no shadow. No writing, no letters."
+  },
+  "ray_yellow": {
+   "size": [1024, 1280],
+   "seed": 2,
+   "steps": 16,
+   "refs": [
+    "jungle-runner-f"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, no textures. The person is exactly the person in the reference image: a lean athletic Black woman with braids, a black cap and a bright yellow sleeveless zip top. The person is turned into a statue of mirror-polished gold chrome: the same body, clothes and hair, but every single part, the face, the skin and the hands too, is smooth reflective gold metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Full body from head to toe with space all around, leaping in mid-air with one arm straight up and one knee high. Plain light grey empty background, no floor, no shadow. No writing, no letters."
+  },
+  "ray_glitch-psydub": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar, and a dark knitted beanie. He is turned into a statue of mirror-polished emerald green chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective emerald green metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge fists raised beside his head. Behind him, only a smooth plain gradient of deep green to turquoise. No writing, no letters."
+  },
+  "ray_house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "house-neon-mesh"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: a muscular man with short brown hair and gold aviator sunglasses, in a hot pink mesh sleeveless zip vest over a white T-shirt. He is turned into a statue of mirror-polished rose pink chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective rose pink metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one arm straight up in the air with an open hand, the other on his hip. Behind him, only a smooth plain gradient of rose pink to pale gold. No writing, no letters."
+  },
+  "ray_krushfunk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "kf-crush-boss"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: a huge fat strongman with a red leather cap, a thick gold chain, a red mesh vest and a black and red quilted sleeveless jacket with pink studs. He is turned into a statue of mirror-polished crimson red chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective crimson red metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, smashing one fist into his open palm in front of his chest. Behind him, only a smooth plain gradient of dark crimson to orange-red. No writing, no letters."
+  },
+  "ray_world-montagem": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "wm-saz-runner"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: a lean muscular man with a patterned headscarf tied behind his head, in an embroidered orange suede waistcoat over a cream vest. He is turned into a statue of mirror-polished copper orange chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective copper orange metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms crossed over his chest. Behind him, only a smooth plain gradient of burnt orange to gold. No writing, no letters."
+  },
+  "ray_uk-garage": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "garage-cargo-camo"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: a muscular man with ginger hair and a cyan mirrored visor, a thick silver chain, and an open camouflage bomber jacket over a black vest. He is turned into a statue of mirror-polished bright cyan chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective bright cyan metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, pointing straight at us with one hand, the other behind his ear. Behind him, only a smooth plain gradient of cyan to deep blue. No writing, no letters."
+  },
+  "ray_phonk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ph-cold-hashbrown"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: a man in a black bucket hat, a thick gold chain, and an open black hooded jacket over a purple T-shirt. He is turned into a statue of mirror-polished acid lime-yellow chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective acid lime-yellow metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, holding the front of his jacket open with both hands. Behind him, only a smooth plain gradient of acid lime to dark olive. No writing, no letters."
+  },
+  "ray_synthwave": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 20,
+   "refs": [
+    "synthwave-outrun"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: a muscular man with black swept-back hair and mirrored sunglasses, in a magenta leather biker jacket with the sleeves pushed up, over a black T-shirt. He is turned into a statue of mirror-polished hot magenta chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective hot magenta metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one fist raised high, the other hand holding his lapel. Behind him, only a smooth plain gradient of hot pink to deep violet. No writing, no letters."
+  },
+  "ray_techno": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "techno-303"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: a big heavy man with brown hair and a glowing cyan visor, in a teal satin track jacket with pale turquoise sleeves. He is turned into a statue of mirror-polished polished silver chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective polished silver metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms raised with open hands. Behind him, only a smooth plain gradient of steel grey to pale blue. No writing, no letters."
+  },
+  "ray_psytrance": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "psy-spiral"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: a muscular man with black hair, a purple headband, and a purple sleeveless top with a hypnotic spiral on it, with bright green bands round his arms. He is turned into a statue of mirror-polished violet purple chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective violet purple metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms spread wide and up like a mystic, palms open. Behind him, only a smooth plain gradient of violet to orange. No writing, no letters."
+  },
+  "ray_dubstep": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dub-welding"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: a hugely muscular man with black hair and brass welding goggles over his eyes, in an open olive-green sleeveless work jacket. He is turned into a statue of mirror-polished dark green chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective dark green metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both fists clenched in front of his chest, flexing. Behind him, only a smooth plain gradient of dark green to yellow-green. No writing, no letters."
+  },
+  "ray_purplesound": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "purple-gfunk-glide"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: an athletic man with quiffed brown hair and white shutter shades, in a shiny purple satin bomber jacket over a white T-shirt. He is turned into a statue of mirror-polished ultraviolet purple chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective ultraviolet purple metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one hand up by his ear, the other pointing up at the sky. Behind him, only a smooth plain gradient of ultraviolet to magenta. No writing, no letters."
+  },
+  "ray_uk-grime": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ug-estate-eski"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: a bearded man in a black bobble hat, and a navy blue padded sleeveless jacket over a long-sleeved black top. He is turned into a statue of mirror-polished midnight blue chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective midnight blue metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms folded across his chest. Behind him, only a smooth plain gradient of midnight blue to ice blue. No writing, no letters."
+  },
+  "ray_tech-house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "th-mop-bucket"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: a muscular man in a brown flat cap and a burnt-orange vest, with a white towel over one shoulder. He is turned into a statue of mirror-polished bronze chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective bronze metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, clapping his hands above his head. Behind him, only a smooth plain gradient of bronze to tangerine. No writing, no letters."
+  },
+  "ray_jungle": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: a lean muscular man in a black cap and a bright yellow sleeveless zip top. He is turned into a statue of mirror-polished gold chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective gold metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, running on the spot with both fists up, straight at us. Behind him, only a smooth plain gradient of golden yellow to dark green. No writing, no letters."
+  },
+  "ray_dnb-gabber": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dnb-riot"
+   ],
+   "prompt": "A still frame from a 1993 computer-animated video: primitive early ray-traced 3D graphics, perfectly smooth hard-edged surfaces, mirror reflections, hard white highlights, slight colour banding, no textures. The person is exactly the person in the reference image: a huge fat scowling man in a black studded bucket hat, a purple tactical vest full of pockets and a bright pink T-shirt. He is turned into a statue of mirror-polished scarlet red chrome: the same body, clothes and hair, but every part of him, skin too, is smooth reflective scarlet red metal, like a liquid-metal shop mannequin, reflecting a black-and-white checkerboard floor and a sunset sky. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, leaning forward and roaring with both fists clenched. Behind him, only a smooth plain gradient of scarlet to black. No writing, no letters."
+  }
+ }
+}

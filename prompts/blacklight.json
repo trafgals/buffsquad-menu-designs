@@ -1,0 +1,177 @@
+{
+ "about": "The prompt of every picture in Blacklight. `refs` are the game's own portraits, given to the model as reference pictures.",
+ "model": "FLUX 3 klein, run locally in ComfyUI",
+ "pictures": {
+  "uv_dnb-gabber": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dnb-riot"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a huge fat scowling man in a black studded bucket hat, a purple tactical vest full of pockets and a bright pink T-shirt. His face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing red jagged teeth and bones, like a skull painted over his face and arms. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, leaning forward and roaring with both fists clenched. Behind him, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_dubstep": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "dub-welding"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a hugely muscular man with black hair and brass welding goggles over his eyes, in an open olive-green sleeveless work jacket. His face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing green thick sound waves rolling round his body. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both fists clenched in front of his chest, flexing. Behind him, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_glitch-psydub": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar, and a dark knitted beanie. His face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing green and turquoise broken stripes and little squares, as if the pattern had skipped. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both huge fists raised beside his head. Behind him, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "house-neon-mesh-f"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a muscular woman with cropped platinum blonde hair and gold aviator sunglasses, in a hot pink sleeveless zip vest. Her face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing hot pink and yellow sunbursts of straight rays. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one arm straight up in the air with an open hand, the other on her hip. Behind her, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_jungle": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a lean muscular man in a black cap and a bright yellow sleeveless zip top. His face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing yellow fern leaves and tiger stripes. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, running on the spot with both fists up, straight at us. Behind him, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_krushfunk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "kf-crush-boss"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a huge fat strongman with a red leather cap, a thick gold chain, a red mesh vest and a black and red quilted sleeveless jacket with pink studs. His face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing red-orange thick zigzags and lightning bolts. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, smashing one fist into his open palm in front of his chest. Behind him, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_lime": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "gp-dub-squelch"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: an enormous, colossally fat scowling man in a shiny lime-green puffer jacket with a high collar and a dark knitted beanie. His face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing green thick lightning bolts and nested triangles. The seams, the zip and the edges of the clothes are stitched in thin glowing fluorescent thread. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, dancing wildly, both huge fists raised beside his head, scowling, both hands inside the picture. Behind him, only pure black. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_phonk": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ph-cold-hashbrown"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a man in a black bucket hat, a thick gold chain, and an open black hooded jacket over a purple T-shirt. His face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing acid yellow-green flames and drips. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, holding the front of his jacket open with both hands. Behind him, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_psytrance": {
+   "size": [1024, 1024],
+   "seed": 2,
+   "steps": 16,
+   "refs": [
+    "psy-spiral-f"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a muscular dark-skinned woman with long brown dreadlocks tied up in a purple headband, in a purple sleeveless top with a hypnotic spiral on it, with bright green bands round her arms. Her face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing orange, green and pink fans of thin straight lines that cross to make curves, like string art, and nested triangles. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms spread wide and up, palms open. Behind her, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_purplesound": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "purple-gfunk-glide-f"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: an athletic woman with big curly violet hair and white shutter shades, in a shiny purple satin bomber jacket over a white T-shirt. Her face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing magenta and violet hexagons and thin parallel stripes. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one hand up by her ear, the other pointing up at the sky. Behind her, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_red": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "kf-blown-woofer"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a heavy-set man with a big belly in a red zip track jacket with white piping over a black mesh vest, black baseball cap, round red-lens glasses and a moustache. His face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing orange flames and zigzags. The seams, the zip and the edges of the clothes are stitched in thin glowing fluorescent thread. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, dancing wildly, one fist punched straight up and the other arm bent, roaring with joy, both hands inside the picture. Behind him, only pure black. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_synthwave": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "synthwave-outrun-f"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in the Australian bush in 1999. There is no other light: skin and clothes are almost lost in deep violet darkness and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a muscular woman with a hot pink swept-up quiff shaved at the sides and mirrored sunglasses, in a magenta leather biker jacket with the sleeves pushed up, over a black top. Her face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing hot pink stripes and a half sun, like a sunset. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, one fist raised high, the other hand holding her lapel. Behind her, only blue-black violet darkness. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_teal": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "techno-303-f"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a big heavy woman with wavy teal bobbed hair, white-framed teal shutter shades and a teal satin bomber jacket. Her face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing turquoise and pink sunbursts of straight rays. The seams, the zip and the edges of the clothes are stitched in thin glowing fluorescent thread. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, dancing wildly, both arms thrown straight up with open hands, laughing, both hands inside the picture. Behind her, only pure black. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_tech-house": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "th-mop-bucket-f"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a muscular woman with a long red ponytail and a brown flat cap, in a burnt-orange vest, with a white towel over one shoulder. Her face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing tangerine rows of short bars, like a step pattern. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, clapping her hands above her head. Behind her, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_techno": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "techno-303"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a big heavy man with brown hair and a glowing cyan visor, in a teal satin track jacket with pale turquoise sleeves. His face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing pale blue and white straight bars and circuit lines. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms raised with open hands. Behind him, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_uk-garage": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "garage-cargo-camo"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a muscular man with ginger hair and a cyan mirrored visor, a thick silver chain, and an open camouflage bomber jacket over a black vest. His face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing cyan and white checks and arrows. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, pointing straight at us with one hand, the other behind his ear. Behind him, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_uk-grime": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "ug-estate-eski"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a bearded man in a black bobble hat, and a navy blue padded sleeveless jacket over a long-sleeved black top. His face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing ice blue sharp splinters, like cracked ice. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both arms folded across his chest. Behind him, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_world-montagem": {
+   "size": [1024, 1024],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "wm-saz-runner-f"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in a forest in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: an athletic woman with long curly black hair and a patterned headscarf, in an embroidered orange suede waistcoat over a cream vest top. Her face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing orange and yellow nested diamonds and woven zigzags. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, both hands behind her head with her elbows out. Behind her, only blue-black violet darkness. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  },
+  "uv_yellow": {
+   "size": [1024, 1280],
+   "seed": 1,
+   "steps": 16,
+   "refs": [
+    "jungle-runner-f"
+   ],
+   "prompt": "Photograph taken at night under ultraviolet black light at an outdoor psytrance party in 1999. There is no other light: skin and clothes are almost black, lost in deep violet darkness, and only fluorescent paint shines, brilliantly. The person is exactly the person in the reference image: a lean athletic Black woman with braids, a black cap and a bright yellow sleeveless zip top. Her face, neck, chest, arms and clothes are covered in hand-painted fluorescent body paint: glowing yellow and pink fans of thin straight lines that cross to make curves. The seams, the zip and the edges of the clothes are stitched in thin glowing fluorescent thread. Seen from head to hips, straight on, exactly in the middle of the picture, facing us, dancing wildly, both arms raised and spread wide with open hands, eyes wide open, both hands inside the picture. Behind her, only pure black. The paint is crisp solid lines and shapes, never dots, never rings. Vivid glowing paint, deep blacks, real skin under the paint. No writing, no letters, no logos."
+  }
+ }
+}
